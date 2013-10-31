@@ -6,8 +6,8 @@ How long does it take to generate high-res/high-detailed terrain heights/normals
 44 seconds - 1024 tiles :: 4km2 					 (Unacceptable loadtime threshold)
 
 
-Method #1: LOD Tree hierachical resolution grids
-_______________
+## Method #1: LOD Tree hierachical resolution grids
+
 Varying resolution LOD Tree: 4 TerrainLODs, resample to 128x128 acceptable load threshold packets and write into 4 TerrainLODs at 4 varying resolutions.
 
 No problem across any set of visibility distances. Draw calls controlled and deteremined by Minimum/Maximum LOD tree constraint which keeps things consistent (not dependant on the number of islands around..). Only need to resample across different sample query sizes only to procedurally generate a unique image over a particular sampled area, since that area can consist of multiple island portions at the current area. 
@@ -15,8 +15,8 @@ No problem across any set of visibility distances. Draw calls controlled and det
 Here's how the hierarchical resolution grid looks like: http://wonderfl.net/c/k9HO
 
 
-Method #2: Single islands or regular grid
-__________________________________________
+## Method #2: Single islands or regular grid
+
 1 TerrainLOD per island (Any island above acceptable load-time threshold is split by acceptable threshold grid size into multiple QuadTreePages arranged in regular grid format.) Draw calls determined by the number of islands around, and their sizes...thus more unpredicatable number of draw calls. However, it is often easier to implement.
 
 The PROBLEM:
