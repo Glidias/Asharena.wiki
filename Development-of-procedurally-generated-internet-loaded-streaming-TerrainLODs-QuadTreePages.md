@@ -15,7 +15,7 @@ No problem across any set of visibility distances. Draw calls controlled and det
 Here's how the hierarchical resolution grid looks like: http://wonderfl.net/c/k9HO
 
 
-## Method #2: Single islands (if small enough) or regular grid QuadTreePages for an island.
+## Method #2: Single-paged islands (if small enough) or regular grid QuadTreePages for an island.
 
 1 TerrainLOD per island (Any island above acceptable load-time threshold is split by acceptable threshold grid size into multiple QuadTreePages arranged in regular grid format.) Draw calls determined by the number of islands around, and their sizes.
 
