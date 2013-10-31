@@ -17,7 +17,7 @@ Here's how the hierarchical resolution grid looks like: http://wonderfl.net/c/k9
 
 ## Method #2: Single islands or regular grid
 
-1 TerrainLOD per island (Any island above acceptable load-time threshold is split by acceptable threshold grid size into multiple QuadTreePages arranged in regular grid format.) Draw calls determined by the number of islands around, and their sizes...thus more unpredicatable number of draw calls. However, it is often easier to implement.
+1 TerrainLOD per island (Any island above acceptable load-time threshold is split by acceptable threshold grid size into multiple QuadTreePages arranged in regular grid format.) Draw calls determined by the number of islands around, and their sizes.
 
 **The PROBLEM:**
 Across 4km visbile distance:
