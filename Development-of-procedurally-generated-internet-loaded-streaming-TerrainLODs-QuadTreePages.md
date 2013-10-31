@@ -25,9 +25,7 @@ Across 4km visbile distance:
 Acceptable load threshold per page 
 * 1.5 seconds - Min 256 draw calls (Unaccceptable number of draw calls)  128x128 sized page
 * 4 seconds - Min 64 draw calls (Kinda too much draw calls here. Not optimal.) 256x256 sized page
-* 12 seconds - 16 (Acceptable number of draw calls)  512x512 sized page
-
-Actually, 256 draw calls is still quite acceptable if you're not considering other aspects of the application (ie. just rendering the terrain alone). But again, keeping everything as optimized as possible may still be needed.
+* 12 seconds - Min 16 draw calls (Acceptable number of draw calls)  512x512 sized page
 
 Across 2km visible distance (or much lower detailed terrain meshes across 4km visible distances):
 Everything drops down/up by 1 level favorably. 64 draw calls. (Kinda too much draw calls here. Not optimal.)
@@ -37,4 +35,4 @@ Everything downs down/up by 2 levels favorably  16 draw calls. (Acceptable numbe
 
 **Conclusion:** Regular grid/regular sample resolutions only works well for terrain in a foggy environment whose visibility distances lies somewhere between 1km to 2km (terrain detail scaled accordingly). In such cases, is terrain LOD really that necessary? Not very necessary if your video card can easily push this amount of polies at full detail (ie. 1-3 million polygons). 
 
-An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . 
+An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . The visibility distance can be adjusted to around 1.5 to 2 kilometers (based on the overhead view, assuming 512 tile pixel units is 1 kilometer).
