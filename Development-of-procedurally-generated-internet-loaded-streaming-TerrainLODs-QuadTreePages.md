@@ -23,9 +23,9 @@ Here's how the hierarchical resolution grid looks like: http://wonderfl.net/c/k9
 Across realistic  >=4km visible distance:
 
 Acceptable load threshold per page 
-* 1.5 seconds - Min 256 draw calls (Unaccceptable number of draw calls)  128x128 sized page
-* 4 seconds - Min 64 draw calls (Kinda too much draw calls here. Not optimal.) 256x256 sized page
-* 12 seconds - Min 16 draw calls (Acceptable number of draw calls)  512x512 sized page
+* 128x128 sized page - 1.5 seconds - Min 256 draw calls (Unaccceptable number of draw calls)  
+* 256x256 sized page - 4 seconds - Min 64 draw calls (Kinda too much draw calls here. Not optimal.)
+* 512x512 sized page - 12 seconds - Min 16 draw calls (Acceptable number of draw calls) 
 
 Across 2km visible distance (or much lower detailed terrain meshes across 4km visible distances):
 Everything drops down/up by 1 level favorably. 64 draw calls. (Kinda too much draw calls here. Not optimal.)
