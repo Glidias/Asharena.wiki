@@ -20,7 +20,7 @@ Here's how the hierarchical resolution grid looks like: http://wonderfl.net/c/k9
 1 TerrainLOD per island (Any island above acceptable load-time threshold is split by acceptable threshold grid size into multiple QuadTreePages arranged in regular grid format.) Draw calls determined by the number of islands around, and their sizes.
 
 **The PROBLEM:**
-Across 4km visbile distance:
+Across realistic  >=4km visible distance:
 
 Acceptable load threshold per page 
 * 1.5 seconds - Min 256 draw calls (Unaccceptable number of draw calls)  128x128 sized page
@@ -35,4 +35,6 @@ Everything downs down/up by 2 levels favorably  16 draw calls. (Acceptable numbe
 
 **Conclusion:** Regular grid/regular sample resolutions only works well for terrain in a foggy environment whose visibility distances lies somewhere between 1km to 2km (terrain detail scaled accordingly). In such cases, is terrain LOD really that necessary? Not very necessary if your video card can easily push this amount of polies at full detail (ie. 1-3 million polygons). 
 
-An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . The visibility distance can be adjusted to around 1.5 to 2 kilometers (based on the overhead view, assuming 512 tile pixel units is 1 kilometer).
+An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . The visibility distance can be adjusted to around 1.5 to 2 kilometers (based on the overhead view, assuming 512 tile pixel units is 1 kilometer). This tries to keep the visiblity settings somewhere between 1km to 2km for fairly acceptable performance. If it was possible to drop visiblity down to 1km, i'm sure the performance would be much more acceptable. On a slower internet connection, it takes like around 12 seconds to download each 512x512 terrain asset. So, not ideal as well. 
+
+Thus, for any visibility distance between 1-2 kilometers, the grid loading approach should be considered. For 1km visibility distance, ALWAYS use the grid loading approach, and consider not even using terrain LOD at all.
