@@ -37,4 +37,4 @@ Everything downs down/up by 2 levels favorably  16 draw calls. (Acceptable numbe
 
 **Conclusion:** Regular grid/regular sample resolutions only works well for terrain in a foggy environment whose visibility distances lies somewhere between 1km to 2km (terrain detail scaled accordingly). In such cases, is terrain LOD really that necessary? Not very necessary if your video card can easily push this amount of polies at full detail (ie. 1-3 million polygons). 
 
-An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . The FPS is like around 20fps to 40 fps depending on the situation (window size and such..). 
+An example of such a regular grid system can be found here: http://www.zephyrosanemos.com/ . 
