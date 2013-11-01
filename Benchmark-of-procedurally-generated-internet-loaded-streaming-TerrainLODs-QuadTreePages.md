@@ -2,8 +2,8 @@ How long does it take to generate high-res/high-detailed terrain heights/normals
 
 * 128x128 tiles - 1.5 seconds :: 250 meters across (3 levels of LOD per page)   	 (Acceptable load threshold)
 * 256x256 tiles  - 4 seconds  :: 500 meters across   (4 levels of LOD per page) ( Slighly heavier acceptable load threshold)
-* 512x512 tiles  - 12 seconds::  1 meter across :: 1km2   (5 levels of LOD per page)   	 (Heavier than acceptable load threshold)
-* 1024x1024 tiles - 44 seconds :: 2 meters across :: 4km2 					(Unacceptable loadtime threshold)
+* 512x512 tiles  - 12 seconds::  1 km across :: 1km2   (5 levels of LOD per page)   	 (Heavier than acceptable load threshold)
+* 1024x1024 tiles - 44 seconds :: 2 km across :: 4km2 					(Unacceptable loadtime threshold)
 
 
 ## Method #1: LOD Tree hierachical resolution grids
