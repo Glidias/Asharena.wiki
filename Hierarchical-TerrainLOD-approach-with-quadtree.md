@@ -13,3 +13,5 @@ Detail of terrain is high up to a tile resolution of 2 by 2 meters per tile. The
 Since each TerrainLOD's maximum LOD is capped to a level that is only a difference of 1 level from the immediate outlying neighbor TerrainLOD, stitching by swapping index buffers (for the edges) is simply done with the current system without needing to use skirts. http://dice.se/wp-content/uploads/Chapter5-Andersson-Terrain_Rendering_in_Frostbite.pdf  5.4.1
 
 I use a quadtree approach because i want to minimize the number of re-samplings approach (or having to load multiple file references per page and re-sample by CPU). Quadtree storage is easy to reference from a filesystem, just x/y position and zoom level, like how Google Maps does it.  http://wonderfl.net/c/k9HO  . A lot of utilities out there can export out your maps into tiles at varying quadtree zoom levels, making it easy to store assets in a scalable way.
+
+Of course, sometimes, a quadtree approach to streaming in terrain assets may be overkill, particularly if your viewing distances isn't that long to justify such an approach. As such, a simple regular grid loading approach would work better in such a case.
