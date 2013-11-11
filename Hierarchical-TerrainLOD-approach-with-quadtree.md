@@ -6,7 +6,7 @@ I figured by overlaying multiple TerrainLODs at varying scales, with their own g
 
 The idea is to create multiple TerrainLOD levels at varying scales (scaleX/scaleY) that follow 2D camera position (simulated with mouse pointer). When the tree changes, it reconfigures the grid layout to load for any new samples for each TerrainLOD level.
 
-The scaled sample of each paged square can be loaded from filesystem, or procedurally generated asynchronously with AS3 workers. I have to keep each payload small at 128x128 resolution if loading is to be fast, since there's normal maps and other assets like precomputed lod geometric errors to load/generate along with each sample, unless streamign from harddisk is done or you're using a fast internet connection.
+The scaled sample of each paged square can be loaded from filesystem, or procedurally generated asynchronously with AS3 workers. I have to keep each payload small at 128x128 resolution if loading is to be fast, since there's normal/texture maps that go along with it besides the heightmap and precomputed lod geometric errors to load/generate along with each sample, unless streamign from harddisk is done or you're using a fast internet connection.
 
 Detail of terrain is high up to a tile resolution of 2 by 2 meters per tile. The smallest paged square is planned to be 250m x 250m if standing at sea-level altitude. This expands outwards to 2km. This provides a total  visual distance of over 4km. It's possible to use more levels to support distances longer than 4km if needed.
 
