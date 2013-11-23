@@ -8,10 +8,12 @@ The current quadtree-based terrain LOD engine implementation can present detaile
 * Polycount: 80,000 to 450,000 triangles
 * Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
 * Terrain Detail: 2x2 meter tiles at higheest level of detail.
+* Fast & accruate per-triangle collision detection against ellipsoids (Using QuadTree and conservative sphere movement loci to grid test, eg. to walk/clip on terrain triangles, detect projectile collisions, etc.)
+* Fast & accruate raycasting ( Using Quadtree and optimized DDA raycasting per chunk grid. Also allows ranged ray-tests for better performance. Eg. Allows 3rd person camera target back-ray to not clip into terrain, allowing unobstructed view of 3rd-person camera targets)
 
 This is run on top of Alternativa3D 8 rendering engine/framework. In my opinion, not bad considering it's just Flash on the web browser. 
 
-For mobile though, specs would probably be very different.
+For mobile though, specs would probably be very different, especially with regards to draw count and polycount..
 
 For quad tree specs, each chunk leaf node consist of 32x32 tiles to render. By default, each streaming page size is set to 3 levels of detail tile dimensions (128x128, 64x64, 32x32), but double-scaled up across further 2-dimensional distances thus forming a minus-1 lower LOD cap the further you go at each step to cover a much larger area at the same cost. Tehcnically, a single renderable QoadTreePage can go up to 1024x1024 or even 2048x2048...though 1024x1024 is the reccomended size and anything >= 2048x2048 is gonig to use a lot more RAM. 
 
