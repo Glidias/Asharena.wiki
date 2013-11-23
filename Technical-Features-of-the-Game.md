@@ -11,7 +11,7 @@ The current quadtree-based terrain LOD engine implementation can present detaile
 * Fast & accruate per-triangle collision detection against ellipsoids (Using QuadTree and conservative sphere movement loci to grid test, eg. to walk/clip on terrain triangles, detect projectile collisions, etc.)
 * Fast & accruate raycasting ( Using Quadtree and optimized DDA raycasting per chunk grid. Also allows ranged ray-tests for better performance. Eg. Allows 3rd person camera target back-ray to not clip into terrain, allowing unobstructed view of 3rd-person camera targets)
 
-This is run on top of Alternativa3D 8 rendering engine/framework. In my opinion, not bad considering it's just Flash on the web browser. 
+This is run on top of Alternativa3D 8 rendering engine/framework on Stage3D.
 
 For mobile though, specs would probably be very different, especially with regards to draw count and polycount..
 
