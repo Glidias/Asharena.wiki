@@ -1,4 +1,4 @@
-Here are some of the technical features used in Asharena as part of the roadmap.
+Here are some of the technical features used in Asharena that are already available or are part of the roadmap.
 
 ### Terrain LOD (Level of Detail) engine
 
