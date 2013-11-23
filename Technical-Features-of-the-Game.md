@@ -13,7 +13,7 @@ This is run on top of Alternativa3D 8 rendering engine/framework. In my opinion,
 
 For mobile though, specs would probably be very different.
 
-For quad tree specs, each chunk leaf node consist of 32x32 tiles to render. By default, each streaming page size is set to 3 levels of detail tile dimensions (128x128, 64x64, 32x32), but double-scaled up across further 2-dimensional distances thus forming a minus-1 lower LOD cap the further you go at each step to cover a much larger area at the same cost. Tehcnically, a single renderable QUadTreePage can go up to 1024x1024 or even 2048x2048...though 1024x1024 is the reccomended size and anything >= 2048x2048 is gonig to use a lot more RAM. The current metric being used for the game is 512 world units to represent 1 kilometer.
+For quad tree specs, each chunk leaf node consist of 32x32 tiles to render. By default, each streaming page size is set to 3 levels of detail tile dimensions (128x128, 64x64, 32x32), but double-scaled up across further 2-dimensional distances thus forming a minus-1 lower LOD cap the further you go at each step to cover a much larger area at the same cost. Tehcnically, a single renderable QUadTreePage can go up to 1024x1024 or even 2048x2048...though 1024x1024 is the reccomended size and anything >= 2048x2048 is gonig to use a lot more RAM. The current metric being used for the game is 512 tiles units to represent 1 kilometer, and each tile is 256x256 world units.
 
 ------------
 
