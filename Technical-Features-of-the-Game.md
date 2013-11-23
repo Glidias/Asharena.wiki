@@ -19,7 +19,7 @@ For quad tree specs, each chunk leaf node consist of 32x32 tiles to render. By d
 
 ------------
 
-### Infinite procedurally generated terrain. including a persitant world
+### Infinite procedurally generated terrain. including a persistant world
 
 A roguelike where the terrain and environment is generated on the fly via a seed value. You can revisit the same areas, though as time passes and players interact with the world persistantly, things might vary. Islands are all created on the fly from any given world location in the infinite Carribean. There's no need for file storage at all to store the terrain data. With a few megabytes of library assets and code, it's already possible to have a large gameworld to explore. 
 
