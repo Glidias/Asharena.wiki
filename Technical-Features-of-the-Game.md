@@ -1,0 +1,36 @@
+Here are some of the technical features used in Asharena as part of the roadmap.
+
+### Terrain LOD (Level of Detail) engine
+
+The current quadtree-based terrain LOD engine implementation can present detailed terrain across all distances (without sacrificing much visual fidelity) easily with the following specs as required for the game.
+
+High runtime performance on desktop
+visible distance: >=4km 
+Polycount: 80,000 to 450,000 triangles
+Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
+Highest Terrain Detail: 2x2 meter tiles at higheest level of detail.
+
+This is run on top of Alternativa3D 8 rendering engine/framework. In my opinion, not bad considering it's just Flash on the web browser. 
+
+For mobile though, specs would probably be very different.
+
+For quad tree specs, each chunk leaf node consist of 32x32 tiles to render. By default, each streaming page size is set to 3 levels of detail tile dimensions (128x128, 64x64, 32x32), but double-scaled up across further 2-dimensional distances thus forming a minus-1 lower LOD cap the further you go at each step to cover a much larger area at the same cost. Tehcnically, a single renderable QUadTreePage can go up to 1024x1024 or even 2048x2048...though 1024x1024 is the reccomended size and anything >= 2048x2048 is gonig to use a lot more RAM.
+
+------------
+
+### Infinite procedurally generated terrain. including a persitant world
+
+A roguelike where the terrain and environment is generated on the fly via a seed value. You can revisit the same areas, though as time passes and players interact with the world persistantly, things might vary. Islands are all created on the fly from any given world location in the infinite Carribean. There's no need for file storage at all to store the terrain data. With a few megabytes of library assets and code, it's already possible to have a large gameworld to explore. 
+
+Note, however, that not everything is procedurally generated. Players contribute to the state of the gameworld in various ways like re-buildings and conquests...THey make permanent changes to the world, such as once an island is conquered, it remains conquered and history is stamped upon the players that influence that island and make their name on it. That's why the gameworld has to keep providing an infinite number of islands to explore. So, everyone can join in from any charted region and make their mark in the gameworld. 
+
+Some games go to the extreme of making everything procedural (down to the items/classes), but we take a bit of a different approach with some "templated" artistic direction/assets, and mostly ingame/outgame player contributions to ensure the sandbox becomes "alive".
+
+Part of the reason of having th environment to be procedurally generated, is because the game has to be accessible from the web without having to download/stream any files from the hard disk. Besides, if the world was infinite, than it needs to be procedurally generated. We simply want an accessible browser game that you can just jump in and play without having to download too many things.
+
+In order to create an infinite procedurally generated terrain environment, bilinear slope sampling (yes, not a very elegant sampling approach) is used across a (sometimes) lower resolution island heightmap, which is than altered upon with noise filters and such at runtime to generate higher terrain assets. Of course, this may not look as good as handcrafted terrains (or handcrafted terrains from procedurally generated ones, thus I might consider having users/contributors create their own loadable island assets for certain "special" regions outside of the game itself. THe purpose of procedural generation is to conveniently provide an immediate sandbox playspace for players without being limited by available content itself.
+
+
+### Seamless streaming
+
+The game tries to achieve as much as possible a seamless experience while travelling around in the world even though everything is procedurally generated unlike stored on harddisk. Assuming, you are not teleporting or travelling at fast hyper-speeds, most of the surrounding regions would already have been "preloaded/preprocessed" in the background already, making traveling to any visible area (with new levels of detail), a seamless process without having to see a "loading" prompt. It should be similar to Oblivion/Skyrim level of exploration. Because we're using AS3 workers for multi-threading, it doesn't affect the main runtime code execution of the game. Of course, if you are teleporting or fast-forward traveling, expect loading screens to appear. But traveling at real-life speeds according to the gameworld, would give you enough time to ensure all potentially visitable surrounding terrain gets preprocessed beforehand before entering it in most situations. Sure, it may not beat the ability so quickly stream in content if flying by airplane at low altitude and such in a game like ARMA 3, but we don't have a hard-disk that pre-stores such content to begin with, and this game (being a browser-based one) needs to cater to hardware limitations that may not have the horsepower to procedurally generate content at larger bulks. 
