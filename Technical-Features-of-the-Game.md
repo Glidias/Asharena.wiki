@@ -2,12 +2,11 @@ Here are some of the technical features used in Asharena that are already availa
 
 ### Terrain LOD (Level of Detail) engine
 
-The current quadtree-based terrain LOD engine implementation can present detailed terrain across all distances (without sacrificing much visual fidelity) easily with the following specs as required for the game.
+The current quadtree-based terrain LOD engine implementation can present detailed terrain across all distances (without sacrificing much visual fidelity) easily with the following specs as required for the game with high runtime performance on desktop.
 
-High runtime performance on desktop
-visible distance: >=4km 
-Polycount: 80,000 to 450,000 triangles
-Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
+* Visible distance: >=4km 
+* Polycount: 80,000 to 450,000 triangles
+* Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
 Highest Terrain Detail: 2x2 meter tiles at higheest level of detail.
 
 This is run on top of Alternativa3D 8 rendering engine/framework. In my opinion, not bad considering it's just Flash on the web browser. 
