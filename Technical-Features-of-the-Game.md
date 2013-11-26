@@ -5,7 +5,7 @@ Here are some of the technical features used in Asharena that are already availa
 The current quadtree-based terrain LOD engine implementation can present detailed terrain across all distances (without sacrificing much visual fidelity) easily with the following specs as required for the game with high runtime performance on desktop.
 
 * Visible distance: >=4km 
-* Polycount: 80,000 to 450,000 triangles
+* Polycount: 80,000 to 450,000... Or 12,000 to 100,000, depends on settings.
 * Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
 * Terrain Detail: 2x2 meter tiles at higheest level of detail.
 * Fast & accruate per-triangle collision detection against ellipsoids (Using QuadTree and conservative sphere movement loci to grid test, eg. to walk/clip on terrain triangles, detect projectile collisions, etc.)
