@@ -5,11 +5,11 @@ Here are some of the technical features used in Asharena that are already availa
 The current quadtree-based terrain LOD engine implementation can present detailed terrain across all distances (without sacrificing much visual fidelity) easily with the following specs as required for the game with high runtime performance on desktop.
 
 * Visible distance: >=4km 
-* Polycount: 80,000 to 450,000... Or 12,000 to 100,000, depends on settings.
+* Polycount: Adjustable to varying systems. 80,000 to 450,000 without hierarchical terrain lod detail drops... 12,000 to 160,000 with hierarchical terrain lod detail drops. Polycount of a single full 4km square island page varies between 10,000 to 200,000 polygons, depending on island complexity and viewpoint. Detail can be dropped further or increased higher if one so wishes.
 * Draw count: (Without VTF support, since Flash doesn't have this by default)...around 32-64 draw calls
 * Terrain Detail: 2x2 meter tiles at higheest level of detail.
 * Fast & accruate per-triangle collision detection against ellipsoids (Using QuadTree and conservative sphere movement loci to grid test, eg. to walk/clip on terrain triangles, detect projectile collisions, etc.)
-* Fast & accruate raycasting ( Using Quadtree and optimized DDA raycasting per chunk grid. Also allows ranged ray-tests for better performance. Eg. Allows 3rd person camera target back-ray to not clip into terrain, allowing unobstructed view of 3rd-person camera targets)
+* Fast & accruate per-triangle raycasting ( Using Quadtree and optimized DDA raycasting per chunk grid. Also allows ranged ray-tests for better performance. Eg. Allows 3rd person camera target back-ray to not clip into terrain, allowing unobstructed view of 3rd-person camera targets)
 
 This is run on top of Alternativa3D 8 rendering engine/framework on Stage3D.
 
