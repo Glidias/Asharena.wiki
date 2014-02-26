@@ -1,5 +1,6 @@
 A modification to the BLITZ turn-based combat system used in Valkerie Chronicles, allowing organised movement of units in the form of groups of men on both player and enemy side. This allows you to control larger groups, without having to micromanage each and every individual within a turn. The result is meant to allow for faster resolution of turns, and the ability to deal simulatenous barrage of attacks as a group together as they move together, rather than isolated ones as individuals (choosing the right formation shape helps you achieve this). The below table indiciates the possible formations you can end up using, depending on the friendly units surrounding an individual. Homogenous (similar class) units can immediately  band together, or a "Alpha/Omega" soldier can band groups of different types of men together under him, assuming the faction conditions are met.
 
+----
 Moving as:			Strength Required
 
 Column				>=2
@@ -20,6 +21,9 @@ Flags:
 (Leader left/center/right)
 (Locked formation)
 (Locked look)
+----
+
+
 
 It's possible to switch from certain formations to another within the same movement turn. However, they take time (ie. further movement) before the new formation pattern is formed up.
 
