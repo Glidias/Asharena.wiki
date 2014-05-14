@@ -1,4 +1,4 @@
-Asharena will be a game that combines the likes of various 3D strategy/tactical RPGs to create a unique role-playing game experience unlike any other, drawing from both classics and newer games within the sRPG genre to create a high-quality playable 3D RPG experience on the web browser.
+Asharena will be a game that combines the likes of various 3D strategy/tactical RPGs to create a unique role-playing game experience. It draws from both classics and newer games within the sRPG genre to create a high-quality playable 3D RPG experience on the web browser.
 
 Inspiration is drawn from the following games and their features (Do a search on them):
 
