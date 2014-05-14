@@ -7,9 +7,9 @@ Inspiration/lessons are drawn from the following games and their features/caveat
 * **Wizardry 8**: For it's attempt of seamless integration of real-time exploration and turn-based combat mode within the exact same 3D environment, with the ability to initiate combat mode anytime to gain an upperhand on the enemy. (Not a fan of it's turn-based slowness and blobber limitations though)
 * **Might & Magic 6 onwards**: It's open-world party-based blobber/interaction explorations. (Not a fan of it real-time combat and blobber limitations though..)
 * **ROME Total War**: Large armies, formations, rain of arrows, etc.
-* **X-Com: Enemy Unknown** : Despite some camera-clipping issues, nice pacing and presentation for a modern turn-based tactics and strategy/management game, despite old-school core fans of the game criticizing it for being too streamlined.
+* **X-Com: Enemy Unknown** : Despite some camera-clipping issues, nice pacing and presentation for a modern turn-based cover/flanking-based tactics and strategy/management game, despite old-school core fans of the game criticizing it for being too streamlined.
 * **Return to Krondor** : Old school blobber exploration game for it's attempt to create a gridless 3D turn-based  non-blobber combat battle experience from it's grid-based predecessor. (Not a real fan of it's presentation and pacing though..)
-* **Startrail: Realms of Arkania**: Old school Blobber exploration RPG with actual trekking fast-travel routes and some hardcore survival/realism difficulty aspects.
+* **Startrail: Realms of Arkania**: Old school Blobber exploration RPG with actual trekking fast-travel routes and some hardcore survival/realism difficulty aspects when traveling with your party.
 
 So what do we wish to have for Asharena?
 
@@ -30,3 +30,4 @@ What Asharena is NOT:
 * Asharena is NOT a item-race game. Every equipment/item will have their caveats and is highly situational based on the character types you use.
 * Asharena is NOT a corpse-looting RPG game. Yes, no longer do you have the unpleasant chore of digging through corpses for trivial spoils, which are automatically collected at the end of each quest scenerio (similar to X-Com) and handled via a party management interface. However, I'd leave it as an option to be able to take the weapons/special-items off dead enemies/friends on the field, if it's strategic/necessary to do so, particularly if you are escaping/abandoning a quest.
 * Asharena is NOT a personal shopping inventory RPG game. You don't need to personally visit or walk up to storehouses to receive services and buy stuffs. All this is handled via a strategic menu interface once you've discovered these city settlement locations on various islands. Only secret areas/shops require personal visitations.
+* Asharena is NOT a MMORPG. It only contain a common multiplayer world of exploration which is globally asynchronous or involve seperate instance-based multiplayer scenerios within this world.
