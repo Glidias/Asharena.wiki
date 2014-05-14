@@ -19,3 +19,4 @@ So what do we wish to have for Asharena?
 * Chain attacks.
 * Strategic enemy AI to analyse your movements during your turn, and than perform any Orders or Actions against you accordingly. The AI must be programmed to be able to predict what the human player is thinking on a broad strategic level, and attmept to counter him, whether it be through turn Actions, or reaction Orders. This is an ambitious point, though. Which is why PVP is still necessary.
 * ( Assuming reaction AI and AI-issued Orders is good enough, possibility to play the game completely real-time without a turn-based mechanic? )
+* Ship exploration/voyaging, discovering new islands and sites to set up your party lairs or colonize for your faction.
