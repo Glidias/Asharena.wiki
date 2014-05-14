@@ -1,6 +1,6 @@
 Asharena will be a game that combines the likes of various 3D strategy/tactical RPGs to create a unique role-playing game experience. It draws from both classics and newer games within the sRPG genre to create a high-quality playable 3D RPG experience on the web browser.
 
-Inspiration is drawn from the following games and their features (Do a search on them):
+Inspiration/lessons are drawn from the following games and their features/caveats (Do a search on them):
 
 * **Valkyria Chronicles**: It's turn-based BLITZ combat system combining both third-person action and turn-based strategy in a gridless 3D environment, with overall good presentation. (Not a fan of it's non-skippable cutscenes, and often non-challenging AI/gameplay at various times.)
 * **Dragon Age/Baldur's Gate/Bioware games**: It's current non-blobber party-based RPG interaction and exploration, top-view tactical orderings, AI NPC scripts, etc. within an open world. It's a real-time game but with the ability to manually freeze the game at anytime to give orders before unpausing and having all actions resolve simultaneously in real-time. (The total pause effect with interrupted sounds and animations can be rather immersion breaking, i feel, though.)
