@@ -10,6 +10,7 @@ Inspiration/lessons are drawn from the following games and their features/caveat
 * **X-Com: Enemy Unknown** : Despite some camera-clipping issues, nice pacing and presentation for a modern turn-based cover/flanking-based tactics and strategy/management game, despite old-school core fans of the game criticizing it for being too streamlined.
 * **Return to Krondor** : Old school blobber exploration game for it's attempt to create a gridless 3D turn-based  non-blobber combat battle experience from it's grid-based predecessor. (_Caveats:_ Not a real fan of it's presentation and pacing though..)
 * **Startrail: Realms of Arkania**: Old school Blobber exploration RPG with actual trekking fast-travel routes and some hardcore survival/realism difficulty aspects when traveling with your party.
+* **Assassin's Creed: Black Flag**: Open-world sea voyaging exploration.
 
 So what do we wish to have for Asharena?
 
