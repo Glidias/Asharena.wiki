@@ -50,7 +50,7 @@ ROADMAP:
 * Include a very basic AI commander to try and behave in place of human players, and include AI encounters with "monster" enemies that are placed around the map, some guarding, some patrolling, etc.. However, don't expect the AI to be formidable/very smart at this time, so expect lots of handicaps and pushovers. 
 
 4th Milestone: (pvp/singleplayer)
-* Evolve AI behaviors by adding Orders that don't just buff stats, but buff/guide your team's reaction AI during the opposing side's turn.
+* Evolve AI behaviors by adding Orders that don't just buff stats, but buff/guide your own team's reaction AI during the opposing side's turn. These act as AI Behaviour modules that allows for great sandbox experimentation.
 
 5th Milestone: (singleplayer-only branch)
 * Further improve AI commanders to behave more like human players, able to analyse a free-form 3D environment and the units within it, and thus make their own tactical predictions like a human would.
