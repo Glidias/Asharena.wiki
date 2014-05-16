@@ -38,7 +38,7 @@ What Asharena is NOT:
 * Asharena is **NOT a personal shopping inventory RPG game**. You don't need to personally visit or walk up to storehouses to receive services and buy stuffs. All this is handled via a strategic menu interface once you've discovered these city settlement locations on various islands. Only secret areas/shops require personal visitations. Your inventory is on-board the boat!
 * Asharena is **NOT a MMORPG**. It only contains a shared multiplayer world for exploration which is globally asynchronous and can involve seperate instance-based multiplayer scenerios within that gameworld itself.
 
-ROADMAP:
+# ROADMAP:
 
 1st Milestone: (pvp/singleplayer branch)
 * To create the core PVP turn-based tactical combat experience, within a small battle arena. Basically, kill the other enemy team, only. PVP experience would be asyncronous by default, though synchronous could be an option as well.
@@ -49,7 +49,7 @@ ROADMAP:
 3rd Milestone: (singleplayer-only branch)
 * Include a very basic AI commander to try and behave in place of human players, and include AI encounters with "monster" enemies that are placed around the map, some guarding, some patrolling, etc.. However, don't expect the AI to be formidable/very smart at this time, so expect lots of handicaps and pushovers. 
 
-The first 3 milestones will involve 3 basic starting proof of concept/tech demos (that are later upgraded and branched out to different versions...for testing) before working towards those milestones. This will lead to a full-featured playable alpha once all 3 milestones are reached. A beta version is not determined yet until perhaps somewhere along the later milestones.
+The first 3 milestones will involve 3 basic starting proof of concept/tech demos (that are later upgraded and branched out to different versions...for testing) before working towards those milestones. This will lead to a full-featured playable alpha release once all 3 milestones are reached. A beta release is not determined yet until perhaps somewhere along the later milestones, or once fine-tuning is done for the first 3 milestones for an acceptable beta release.
 ____________
 
 4th Milestone: (pvp/singleplayer)
