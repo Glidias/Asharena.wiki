@@ -37,3 +37,20 @@ What Asharena is NOT:
 * Asharena is **NOT a corpse-looting Giant Backpack RPG game**. Yes, no longer do you have the unpleasant chore of digging through corpses for trivial spoils and collecting stuff for you and your party, which are automatically collected at the end of each quest scenerio (similar to X-Com) and handled via a party management interface. However, I'd leave it as an option to be able to take the weapons/special-items off dead enemies/friends on the field, if it's strategic/necessary to do so, particularly if you are escaping/abandoning a quest. Note that without a personal bag to carry around by default, you can't carry much. You'd need to hire looter AI NPCs if you wish to handle such menial collection jobs.
 * Asharena is **NOT a personal shopping inventory RPG game**. You don't need to personally visit or walk up to storehouses to receive services and buy stuffs. All this is handled via a strategic menu interface once you've discovered these city settlement locations on various islands. Only secret areas/shops require personal visitations. Your inventory is on-board the boat!
 * Asharena is **NOT a MMORPG**. It only contains a shared multiplayer world for exploration which is globally asynchronous and can involve seperate instance-based multiplayer scenerios within that gameworld itself.
+
+ROADMAP:
+
+1st Milestone: (pvp/singleplayer branch)
+* To create a core full-featured PVP turn-based tactical combat experience in a small battle arena ). Basically, kill the other enemy team, only. PVP experience would be asyncronous by default, though synchronous could be an option as well.
+
+2nd Milestone: (pvp/singleplayer)
+* To implement exploration scenerios mixed with the PVP turn-based tactical combat over larger maps and terrain that also involves mission objectives to fight for. PVP interaction would most likely be asynchronous as it involves a longer-drawn multiplayer scenerio campaign that involves RPG exploration as well, somewhat like Heroes of Might & Magic.
+
+3rd Milestone: (singleplayer-only branch)
+* Include a very basic AI commander to try and behave in place of human players, and include AI encounters with "monster" enemies that are placed around the map, some guarding, some patrolling, etc.. However, don't expect the AI to be formidable/very smart at this time, so expect lots of handicaps and pushovers. 
+
+4th Milestone: (pvp/singleplayer)
+* Evolve AI behaviors by adding Orders that don't just buff stats, but buff/guide your team's reaction AI during the opposing side's turn.
+
+5th Milestone: (singleplayer-only branch)
+* Further improve AI commanders to behave more like human players, able to analyse a free-form 3D environment and the units within it, and thus make their own tactical predictions like a human would.
