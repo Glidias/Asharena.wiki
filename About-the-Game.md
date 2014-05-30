@@ -30,7 +30,7 @@ So what do we wish to have for Asharena?
 Considered features specific to open-world exploration only:
 
 * **Realistic fast travel routes** Once a place is deemed explored and "safe", a route can be drawn/automatically created from one location to another. Such routes may lie automatically along common roads and passes. Fast travel along this routes is subjected to being "intercepted" by possible encounters, though you can manually travel on foot if you wish to discover new sites.
-* **Ship exploration/voyaging/party management**. Discovering new islands and sites to set up your party lairs or colonize for your faction. And yes, there's fast-travel routes from known islands to islands, and it can be interrupted by sea-based encounters, though you can manually voyage out over the bare open seas if you wish and discover uncharted islands.
+* **Ship exploration/voyaging/party management**. Discovering new islands and sites to set up your party lairs or colonize for your faction. And yes, there's fast-travel routes from known islands to islands, and it can be interrupted by sea-based encounters, though you can manually voyage out over the bare open seas if you wish and discover uncharted islands. There can be some survivalist aspects such as maintaining water/food supplies for your boat party.
 
 What Asharena is NOT:
 * Asharena is **NOT a item-race game**. Every equipment/item will have their caveats and is highly situational based on the character types you use. 
