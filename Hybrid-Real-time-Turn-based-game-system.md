@@ -1,6 +1,8 @@
+If a phase based system is used, within a team's phase, an active third-person player (and optionally any surrounding followers), are chosen to move as part of their turn within a phase. Turns are provided within the phase based on the amount of command points available. 
+
 THE TURN-BASED ASPECT:
 -------------------
-Time doesn't pass unless the active player (or his companions) on their turn moves. This will deplete the Time Unit bar on the HUD. The amount of time being moved forward by the leader will translate to his followers. If in situations where the squad followers needs further time to move into exact formation positions given the obstacles that get in the way, a key can be pressed (or auto-enabled) to order men to "move into" formation, but this will deplete time as well while the fellow men moves about to their intended formation positions.
+Time doesn't pass unless the active leader player on their turn moves. This will deplete the Time Unit bar on the HUD. The amount of time being moved forward by the leader will translate to his followers. If in situations where the squad followers needs further time to move into exact formation positions given the obstacles that get in the way, a key can be pressed (or auto-enabled) to order men to "move into" formation, but this will deplete time as well while the fellow men moves about to their intended formation positions.
 
 When time passes, enemy aggro attacks/reactions can be triggered.
 
