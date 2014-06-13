@@ -1,6 +1,6 @@
 THE TURN-BASED ASPECT:
 -------------------
-Time doesn't pass unless the active player (or his companions) on their turn moves. This will deplete the Time Unit bar on the HUD. The amonut of time being moved by the leader will translate to his followers. If in situations where the squad followers needs further time to move into formation given the obstacles that get in the way, a key can be pressed (or auto-enabled) to order men to "move into" formation, but this will deplete time as well while the fellow men moves about to their intended formation positions.
+Time doesn't pass unless the active player (or his companions) on their turn moves. This will deplete the Time Unit bar on the HUD. The amount of time being moved forward by the leader will translate to his followers. If in situations where the squad followers needs further time to move into formation given the obstacles that get in the way, a key can be pressed (or auto-enabled) to order men to "move into" formation, but this will deplete time as well while the fellow men moves about to their intended formation positions.
 
 When time passes, enemy aggro attacks/reactions can be triggered.
 
