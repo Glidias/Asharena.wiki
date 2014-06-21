@@ -1,13 +1,13 @@
 Unit types (eg. Knight, Archer, Viking, Skirmisher, Pirate-Captain, etc.) are set to standard Alpha, Gamma and Beta achetypes. ALpha and Gamma units are treated as commisioned officers, and thus have a certain degree of command/control over men across all unit types on a strategic level, able to activate any surrounding men of any unit type to join him. Beta units vary in rank and are non-commisioned specialists, so they only are able to activate surrounding men of their own unit type. The use of Alpha, Gamma and Beta characteristics in unit types add the necessary realism and chain of command dynamics (and relationship) system within a fighting party, with certain unit types being the "dominate-all A-personality" type (eg. Alpha) while some are a bit more of a "negotiative friendly G(good)-personality type" type (eg. Gamma), whlie the rest are mostly the "leader-specialist/follower" types (eg. Betas).
 
 A certain amount of power points is provided for the player to create his party.
-CPs are provided accordingly based on the number of Alphas and Gammas available, at the start of party deployment:
+CPs are provided accordingly based on the number of Alphas and Gammas available, at the start of party deployment: eg.
 
 * 1 Alpha: 5 CP ; for 10 power points
 * 1 Gamma: 3 CP ;  for 5 power points
 * 1 Beta: No CPs provided ; for 1 power point
 
-The amount of CPs awarded can vary, but usually the Gamma units will provide significantly less CPs (about half) compared to Alpha.
+The amount of CPs awarded can vary (subjected to change), but usually the Gamma units will provide significantly less CPs (about half) compared to Alpha and the amount of power points required matches in proportion as well.
 
 Alphas can activate up to 9 units of any type around him.
 Gamma can activate up to 3 units of any type around him.
