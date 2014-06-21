@@ -2,9 +2,11 @@ Unit types (eg. Knight, Archer, Viking, Skirmisher, Pirate-Captain, etc.) are se
 
 A certain amount of power points is provided for the player to create his party.
 CPs are provided accordingly based on the number of Alphas and Gammas available, at the start of party deployment:
-1 Alpha: 5 CP ; for 10 power points
-1 Gamma: 3 CP ;  for 5 power points
-1 Beta: No CPs provided ; for 1 power point
+
+* 1 Alpha: 5 CP ; for 10 power points
+* 1 Gamma: 3 CP ;  for 5 power points
+* 1 Beta: No CPs provided ; for 1 power point
+
 The amount of CPs awarded can vary, but usually the Gamma units will provide significantly less CPs (about half) compared to Alpha.
 
 Alphas can activate up to 9 units of any type around him.
