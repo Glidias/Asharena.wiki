@@ -8,6 +8,8 @@ When time passes, enemy aggro attacks/reactions can be triggered.
 
 Every unit has their own persistent time fuel meter. Thus, a unit in the formation with less time fuel will break off earlier during the movement (this is due to the unit having took a turn before).
 
+Every activated unit in a turn can execute at least 1 Action (usually a basic attack on the enemy...), though there can be other special type of actions.
+
 
 THE REAL-TIME CHALLENGE:
 ---------------------------------
