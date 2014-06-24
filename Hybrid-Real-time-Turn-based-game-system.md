@@ -10,6 +10,8 @@ Every unit has their own persistent time fuel meter. Thus, a unit in the formati
 
 Every activated unit in a turn can execute at least 1 Action (usually a basic attack on the enemy...), though there can be other special type of actions.
 
+Cycling of units can be done to determine the pointman, or permanently break out of the formation.
+
 
 THE REAL-TIME CHALLENGE:
 ---------------------------------
