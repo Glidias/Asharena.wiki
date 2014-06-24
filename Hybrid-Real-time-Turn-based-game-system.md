@@ -12,6 +12,8 @@ Every activated unit in a turn can execute at least 1 Action (usually a basic at
 
 Cycling of units can be done to determine the pointman, or permanently break out of the formation.
 
+Each turn in combat usually lasts 5 seconds.
+
 
 THE REAL-TIME CHALLENGE:
 ---------------------------------
