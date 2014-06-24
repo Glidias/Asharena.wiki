@@ -74,16 +74,22 @@ Rule/Aesthetic variations that can be included in optionally:
 
 
 1) Auto-attacking Rule: All enemy aggro also reacts at turn end (ie. they haven't reacted yet), against any nearby units whether they are active or not (ie. even aginst those crouching inactively)! Thus, it may encourage players to move out of the enemy's vincity before ending the turn to prevent any enemy reactions on end-turns to prevent conflict.
+
  a) Based on the time taken for the enemy's action, enemy will be inactive for that amount of time in the next turn against any active units.
+
  b) All crouching(ie.inactive) friendlies also can retailiate against any enemy aggro that attacked them.
+
  c) All crouching (ie.inactive) friendies can also react against any nearby enemies that attacked them, not necessarily out of retailiation only, but their stance will be defensive always and they'll resort to defensive autoattacks. Enemie aggro will always turn to face any given enemy that pose the most danger to them.
+
 In short, every end-turn can result in an exchange of reaction blows among all sides as time will pass for a short among of time. This is shown one-by-one in a sequential manner to the player or can occur all simulatenously (if the player so wishes to save time). This means that choosing to activate a given unit for a current turn, is done specifically to help "change" the situation or move them out of danger zones where their health is too low or they are too weak already to deal against reaction attacks. You could simply skip and end turns quickly with the press of a button, and autoattacking will occur accordingly if you have option c enabled with no one changing their positions yet. The use of a unit's explicit turn is used to move 1 or more units strategically while the enemies momentarily react/focus on those units that is making that strategic movement. However, every end-turn will still result in time-passing for a bit, with various reaction-blow exchanges occuring through basic aggro reaction AI between both sides among the units that were inactive and didn't move throughout the turn, but will still auto-attack. Part of the strategy with turns is to simply gather surroudning men (via verbal communication) to move into a different position, than let autoattacks occur once per turn. This autoattack mechanic allows for a turn-based game without the repetition of having to manually re-activate the unit again and re-attack the same target. It can potentially allow phases to resolve faster, or at least have auto-attacks occur in between turns among inactive units to avoid trivial manually re-attacks. Using this system can also cover the rule of chain/support fire attacks as well. It also makes each phase more eventful as well because auto-attacks occur at the end of every given turn, simulating a chaotic ongoing battle.
 
 
 Aggro Reaction stances can either be defensive or counter-aggressive or very-aggressive.
 ----------------------------
 Defensive: Only attack if within range, will have defenseive bonus if being attacked while out of weapon range and can't retailiate..
+
 Defensive/retailatory-aggressive: Will charge up to attack out of retailiation.
+
 Defensive/interceptory-aggressive: Will charge up to attack if out of retailiation range.
 Very-aggessive: Will charge up to attack if <= 1.5(or more) weapon range or in any of the above cases.
 
