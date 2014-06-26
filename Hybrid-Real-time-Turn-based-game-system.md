@@ -72,7 +72,7 @@ This system combines the likes of:
 
 Rule/Aesthetic variations that can be included in optionally:
 
-0) Aesthetic: Player chooses/activates units to become "active" in the current turn. All other inactive units for that phase turn remain in a crouched defensive position against nearby enemies. This visually looks more interesting because it makes the standing players (ie. the active ones) appear more prominent and the focus of attention among the enemy aggro.
+0) Aesthetic: Player chooses/activates units to become "active" in the current turn. All other inactive units for that phase turn remain in a crouched defensive position against nearby enemies, since they are holding position. This visually looks more interesting because it makes the standing players (ie. the active ones) appear more prominent and the focus of attention among the enemy aggro. Also, crouching inactive players allow the active players behind to be able to to fire/thrust spears over their shoulders.
 
 1) Give inactive-phase side the opportunity to perform (1/or any among of) auto-attack reaction move(s) against any inactive targets at the end of every turn?
 
