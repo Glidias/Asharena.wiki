@@ -1,4 +1,4 @@
-If a phase based system is used, within a team's phase, an active third-person player (and optionally any surrounding followers), are chosen to move as part of their turn within a phase. Turns are provided within the phase based on the amount of command points available. Multiple units can move within a turn (via followers and a pointman) given specific rules (Leader/follower unit types), but only one of the units can take 1 action per turn.
+If a phase based system is used, within a team's phase, an active third-person player (and optionally any surrounding followers), are chosen to move as part of their turn within a phase. Turns are provided within the phase based on the amount of command points available. Multiple units can move within a turn simulataneously (via followers and a pointman) given specific rules (Leader/follower unit types), but only one of the units can take 1 action per turn.
 
 THE TURN-BASED ASPECT:
 -------------------
