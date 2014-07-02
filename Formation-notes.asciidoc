@@ -47,13 +47,13 @@ List of all Formations:
 3) Staggered Column
 4) Wedge-Line
 5) Diamond-Line
-5) Wedge-Fill
-6) Diamond-Fill
-7) Eschelon-Left
-8) Reverse-Eschelon-Left
-9) Eschelon-Right
-10) Reverse-Eschelon-Right
-11) Phalanx  (specify total in row)
+6) Wedge-Fill
+7) Diamond-Fill
+9) Eschelon-Left
+9) Reverse-Eschelon-Left
+10) Eschelon-Right
+11) Reverse-Eschelon-Right
+12) Phalanx  (specify total in row)
 
 
 Line: r=0
