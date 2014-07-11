@@ -87,3 +87,45 @@ Wedge-Fill: r=0, t=frontline total in row until t is 1 men on left and right (2 
 Vee-Fill: Wedge-Fill in reverse 
 
 Diamond-fill: Same as Wedge-Fill but total number of poeple divide by 2 and mirror
+
+
+Large-Squad Follow the Leader AI positioning approach
+--------------------------------------------------------
+Column/Snake position must tend to be used by default when navigating through densely obstacled environments. Backup positions are created along the given snake/column path in order  for soldiers to line up behind the leader if the formation position cannot be occupied by them.
+
+HOW?:
+- Require non-blocking path to/from defaulted column/snake position  (test against blocking walls) to target formation position.
+
+
+// Test target position
+if ( Valid to leader? )  // Require non-blocking straight path to leader (test against blocking walls)
+{
+  if ( Valid to member position? )  {  // Require non-blocking straight path to member (test against blocking walls)
+       // Pick target position 
+   }
+   else {   // CASE B
+      
+      if (column position valid to member position) { // require non-blocking straight path to member (test against blocking walls)
+       {
+          // consider going to target position directly, or pick binary determined position that links to target position
+       }
+      else {  // LATTER case seems to be more straightforward.. 
+  	    // member picks towards next available column position until found to be valid to member position, and if so, goes there directly.
+
+      }
+      
+   }
+}
+else {  // CASE C
+
+  // pick to next avialble column position always  
+   // (if member from CASE B cancels pick towards next availble column position, move up to next available column position)
+}
+
+
+2 DIfferent columns to use:
+
+1) Straight Column(s): From rearGuard to the person he is following that leads to leader (otherwise revert to snake column always), 
+ or From winger to leader
+2) Snake Column:  
+
