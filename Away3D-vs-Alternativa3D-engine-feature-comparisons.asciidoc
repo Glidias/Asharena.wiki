@@ -1,0 +1,29 @@
+Particle System - 
+------------------------------------------
+All-Type-Geometry-based Particle-System - Away3D, Alternativa3D(mod)
+Individual Particle Rotation/Full-Transform - Alternativa3D(mod)
+Fog - Away3D, Alternativa3D(mod)
+
+Terrain: 
+-------------------------------------------------
+Texture Splatting - Away3D  (need a custom material for Alternativa3D)
+TerrainLOD - Alternativa3D(mod)
+
+Post Processing -
+------------------------------------------------
+Depth of Field/Bloom/Water  - Away3D, Alternativa3D(mod)
+MotionBlur - Away3D
+
+2D:
+-----------------------
+Starling Integration - Away3D, Alternativa3D(mod)
+
+Dynamic Model Batching optimization
+-----------------
+Hierchical Model Batching - Alternativa3D
+
+Extras:
+--------
+Basic Collision Collider - Alternativa3D
+Physics - AwayBullet, AlternativaPhysics
+ConstructionHelpers like Extrude,etc. - Away3D
