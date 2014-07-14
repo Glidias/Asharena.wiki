@@ -1,3 +1,5 @@
+[Depeciated]
+
 How long does it take to generate high-res/high-detailed terrain heights/normals (excluding perhaps other stuffs/details..) asynchronously? (or downloading through a not-so-fast internet connection...) while exploring the gameworld?
 
 * 128x128 tiles - 1.5 seconds :: 250 meters across (3 levels of LOD per page)   	 (Acceptable load threshold)
