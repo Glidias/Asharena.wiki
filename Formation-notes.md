@@ -100,7 +100,7 @@ Large-Squad Follow the Leader AI positioning approach
 For a basic column formation, player can choose between snaking or a straight column, ignorign the below algorithm. For such column-only formation, an attempt can be made to stagger it if possible, given a player setting.
 
 
-The algorithm to fill up zone of formation spots with >3 or >4 men:
+The algorithm to fill up obstacled zone of formation spots with >3 or >4 men:
 ---------------------------------------------------------------
 Currently, there's a party Diamond/Wedge/Vee formation  gizmo for 4 man-parties to navigate through obstacled environments. But what happens when dealing with larger squads >3/>4 that use custom formations that isn't a column/snake? Basically, squads that can potentially be as large as Rome Total War units.
 
