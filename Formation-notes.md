@@ -102,6 +102,8 @@ For a basic column formation, player can choose between snaking or a straight co
 
 The algorithm to fill up zone of formation spots with >3 or >4 men:
 ---------------------------------------------------------------
+Currently, there's a party Diamond/Wedge/Vee formation  gizmo for 4 man-parties to navigate through obstacled environments. But what happens when dealing with larger squads that use custom formations that isn't a column/snake?
+
 Fallback Column consist of straight column + snake positions:
  Any posiion along straight column removes any touchign position along snake position column.
 This forms up the entire set of candidate reference positions to fallback on if default formation position isn't valid enough. Raycasting is done from this position to origianlly intended formation position to get a valid position to fill in the event the default formation position lacks direct environmental LOS towards leader position or can't fit within the environment.
