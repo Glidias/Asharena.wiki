@@ -102,7 +102,7 @@ For a basic column formation, player can choose between snaking or a straight co
 
 The algorithm to fill up zone of formation spots with >3 or >4 men:
 ---------------------------------------------------------------
-Currently, there's a party Diamond/Wedge/Vee formation  gizmo for 4 man-parties to navigate through obstacled environments. But what happens when dealing with larger squads that use custom formations that isn't a column/snake?
+Currently, there's a party Diamond/Wedge/Vee formation  gizmo for 4 man-parties to navigate through obstacled environments. But what happens when dealing with larger squads >3/>4 that use custom formations that isn't a column/snake? Basically, squads that can potentially be as large as Rome Total War units.
 
 Fallback Column consist of straight column + snake positions:
  Any posiion along straight column removes any touchign position along snake position column.
