@@ -91,41 +91,28 @@ Diamond-fill: Same as Wedge-Fill but total number of poeple divide by 2 and mirr
 
 Large-Squad Follow the Leader AI positioning approach
 --------------------------------------------------------
-Column/Snake position must tend to be used by default when navigating through densely obstacled environments. Backup positions are created along the given snake/column path in order  for soldiers to line up behind the leader if the formation position cannot be occupied by them.
-
-HOW?:
-- Require non-blocking path to/from defaulted column/snake position  (test against blocking walls) to target formation position.
-
-
-// Test target position
-if ( Valid to leader? )  // Require non-blocking straight path to leader (test against blocking walls)
-{
-  if ( Valid to member position? )  {  // Require non-blocking straight path to member (test against blocking walls)
-       // Pick target position 
-   }
-   else {   // CASE B
-      
-      if (column position valid to member position) { // require non-blocking straight path to member (test against blocking walls)
-       {
-          // consider going to target position directly, or pick binary determined position that links to target position
-       }
-      else {  // LATTER case seems to be more straightforward.. 
-  	    // member picks towards next available column position until found to be valid to member position, and if so, goes there directly.
-
-      }
-      
-   }
-}
-else {  // CASE C
-
-  // pick to next avialble column position always  
-   // (if member from CASE B cancels pick towards next availble column position, move up to next available column position)
-}
-
-
 2 DIfferent columns to use:
 
 1) Straight Column(s): From rearGuard to the person he is following that leads to leader (otherwise revert to snake column always), 
  or From winger to leader
 2) Snake Column:  
 
+For a basic column formation, player can choose between snaking or a straight column, ignorign the below algorithm. For such column-only formation, an attempt can be made to stagger it if possible, given a player setting.
+
+
+The algorithm to fill up zone of formation spots with >3 or >4 men:
+---------------------------------------------------------------
+Fallback Column consist of straight column + snake positions:
+ Any posiion along straight column removes any touchign position along snake position column.
+This forms up the entire set of candidate reference positions to fallback on if default formation position isn't valid enough. Raycasting is done from this position to origianlly intended formation position to get a valid position to fill in the event the default formation position lacks direct environmental LOS towards leader position or can't fit within the environment.
+
+Optional boundShape of formation to remove away all column spots along snake trail..
+For any unavailble spot, raycast to target position from next availble trail spot. WIll hit boundShape, bounding spots, and any blocking obstacles that are in the nevionrment that form part of the default formation.
+
+Any added newly added raycasted positions along column becomes a contigent blocking obstacle. Basically, it doesn't itnertrupt raycast but if final position lies within such contigent blocking obstalces, re-recast against continent blocking obstacle and repeat until clear.
+
+Is final recasted position touching existing position from where it was recasted from? If so, then need to move to next available position along column trail, else consider reusing back same casting source position. 
+
+If no more positions are lfeft, then those remainign troops have to keep still until more reference positions are available (or they are manually commanded to move into a specifc position). "?" HUD alert must show on top of these men to indicate men that aren't movign yet but feel a bit "lost".
+
+Another problem with this approach is that the final contingent raycasted positions may somehow lack LOS to leader permanetnly if it seals off the team. In such a case, they should have stuck to the column (eg. 1 way-entry doorawys to a given zone such as a single room in a house). Perhaps, such areas have to be tagged to avoid using the filling algorithm, but always stick to the column for anyone outside the zone. Or perhaps, there's no choice but to manually command everyone to fall into column position for such areas. Another way is to have an option enabled to always ensure all final raycasted positions must have LOS towards leader -or- else it has to be binary subdivided down until column position is used at the last resort.,, but this would most likely revert most positions to column in such a case.
