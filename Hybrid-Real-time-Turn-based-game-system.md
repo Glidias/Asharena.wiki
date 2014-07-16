@@ -97,3 +97,29 @@ Unit orders/abilities can include:
 Suppression Fire: Works against enemies behind cover by forcing them to crouch behind while arrows/bullets are being fired at them throughout the duration of someone else's turn, so they themselves can't deal reaction fire. Anytime, suppression fire is triggered, time will pass in real time and the enemies under the effect of suppression fire can still react against ANY unit, particular those dealing suppression fire, by turning towards them to block with shields, crouching bheind cover, or attempting to retreat out of range.
 
 Taunt: etc.
+
+
+FriendlyAggro
+EnemyAggro
+
+Turn-based Rogue-like pause-time game.
+
+
+0. Stand Ground
+
+Giving AI reaction orders to perform on opposing side's turn (uses 1 star):
+
+1. Defend Ground (will draw available FriendlyAggro when moving)
+2. Attack target (will draw available FriendlyAggro to retialiate/interupt when attacking)
+3. Engage & Attack target (will draw available FriendlyAggro as above and while attacking)
+4. Standing Ground Barrage
+
+can provide conditions to trigger given orders.
+
+
+available FriendlyAggro cannot be engaged against EnemyAggro...else they're considered busy defending against EnemyAggro!
+
+
+You can disband/reband any followers back to friendly aggro accordingly in order to react adequately against ai reaction orders....
+
+Any EnemyAggro that is actively running a raection order, will be marked with a unique color.
