@@ -114,7 +114,7 @@ Giving AI reaction orders to perform on opposing side's turn (uses 1 star):
 3. Engage & Attack target (will draw available FriendlyAggro as above and while attacking)
 4. Standing Ground Barrage
 
-can provide conditions to trigger given orders.
+can provide conditions to trigger/cancel/switch given orders.
 
 
 available FriendlyAggro cannot be engaged against EnemyAggro...else they're considered busy defending against EnemyAggro!
