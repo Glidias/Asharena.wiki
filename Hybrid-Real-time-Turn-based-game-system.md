@@ -123,3 +123,29 @@ available FriendlyAggro cannot be engaged against EnemyAggro...else they're cons
 You can disband/reband any followers back to friendly aggro accordingly in order to react adequately against ai reaction orders....
 
 Any EnemyAggro that is actively running a raection order, will be marked with a unique color.
+
+Give orders: (This can be given on your turn vs on enemy's turn)
+
+1. Suppressive Fire (1 star)
+2. Move to location (1 star)
+3. Attack target (1 star)
+4. Pursue & Attack (1 star)
+5. Encircle Area (1 star)
+6. Barrage Area (1 star)
+7. Defend Area (1 star)
+8. Charge Area (1 star)
+9. Follow Me (0 star)
+10. Stand Ground (0 star)
+11. stop & Hold Fire (0 star)
+
+
+Conditions to trigger:
+
+* Immediate
+* On shout
+
+
+Condiritions to cancel/switch:
+- ....
+
+Generally, if such orders can be given on the fly, than why is there a need to have a turn based system with Player vs Enemy phase? Why not just have a permanent Player Phase with RTWP, and enemy gives orders to react/act accordingly? 
