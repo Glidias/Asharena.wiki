@@ -1,4 +1,4 @@
-THe combat system for this sRPG combines the likes of Valkyria CHronicles, classic X-Com, and Dragon Age: Origins. Time units are used only only when unit movement occurs. Otherwise, the game's events are literraly paused throughout in most cases, similar to a rogue-like rpg system (where time only passes when movement occurs).
+The combat system for this sRPG combines the likes of Valkyria CHronicles, classic X-Com, and Dragon Age: Origins. Time units are used only only when unit movement occurs. Otherwise, the game's events are literraly paused throughout in most cases, similar to a rogue-like rpg system (where time only passes when movement occurs).
 
 It provides 2 modes of play at the moment:
 
@@ -42,7 +42,7 @@ _____________________
 
 Phase based RTWP metagame:
 ---------------------------
-WHen enemy reaction fire occurs in some games, there can optionally be partial RTWP (real-time with pause) option during the duration of the projectile/swing travel if available to simulate time pressure. ANd the game can be autopaused at fixed intervals during such moments (usually a fraction of a second) as counter actions can be done against them. All pause timings during such moments are fixed to a certain time unit interval only, so it doesnt reward players for being able to hit the pause button quickly, as it makes no difference since all pause timings are standandized and cannot be abused.
+WHen enemy reaction fire (or some projectile fire) occurs in some games, there can optionally be partial RTWP (real-time with pause) option during the duration of the projectile/swing travel if available to simulate time pressure. ANd the game can be autopaused at fixed intervals during such moments (usually a fraction of a second) as counter actions can be done against them. All pause timings during such moments are fixed to a certain time unit interval only, so it doesnt reward players for being able to hit the pause button quickly, as it makes no difference since all pause timings are standandized and cannot be abused. Basically , as long as there's any projectile/swinging movement that enforces real-time mode for that moment, there's an ability to autopause for such moments.
 
 Summary:
 -------------------
@@ -56,3 +56,7 @@ A typical turn in this combat system is very similar to classic X-com, which inv
 What makes it different?
 
 5. With the ability to personally command whole party formations via a limited amount of CPs per turn, games can involve larger army conflicts between opposing sides. Party members in a squad formation autoamtically move together in formation, streamlining the process of moving each unit 1 by 1 in a traditional X-Com boardgame system. Thus, there is theoritically no limit to the size of a given army vs another army. It all boils down on which particular units you wish to activate and perform critical actions during your turn. 
+
+Is it possible to NOT use 3rd person-shooter  view? I suck at shooters! 
+----------------------------------
+Even though the game doesn't need twitch reflexes and the 3rd person view is used for players that like playing tactical shooters and like to feel like being a soldier/squad-leader on the ground, the combat system can be adapted to games that don't use a 3rd person WSAD approach to warfare. A top overhead view with point+click can be used as well and the same rules can still apply.
