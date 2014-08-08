@@ -65,6 +65,7 @@ Even though the game doesn't need twitch reflexes and the 3rd person view is use
 
 Analog Valkerie Parties mode:
 -------------------------------
+
 *1 CP will allocate 1 TU bar for a group of men.
 *Whatever time movement the pointman did, the others will move according to that time as well.
 *Moving others seperately will use up TUs as well.
