@@ -60,3 +60,22 @@ What makes it different?
 Is it possible to NOT use 3rd person-shooter  view? I suck at shooters! 
 ----------------------------------
 Even though the game doesn't need twitch reflexes and the 3rd person view is used for players that like playing tactical shooters and like to feel like being a soldier/squad-leader on the ground, the combat system can be adapted to games that don't use a 3rd person WSAD approach to warfare. A top overhead view with point+click can be used as well and the same rules can still apply.
+
+
+
+Analog Valkerie Parties mode:
+-------------------------------
+*1 CP will allocate 1 TU bar for a group of men.
+*Whatever time movement the pointman did, the others will move according to that time as well.
+*Moving others seperately will use up TUs as well.
+*TUs only used for movement, with 1 action that can be executed for each unit. Hotkey is availble to recharge all units and reuse another CP.
+*Enemies can react for as many times as they want as time passes.
+*Group Orders Mode (RTS/Dragon Age order style) vs Individual Target Mode (Valk Style)
+*1 CP for 1 individual target mode action and the rest are ordered actions that can be released. All these actions can be executed at the end of the movement (when ending turn) or before it. But doing this earlier before the movement will deplete TUs according to the duration of the action. Ordered actions do not have a percentage indicator. AI party members that do not have orders will create orders for themselves and target neemeis accordingly as time progresses.
+*Unit Energy to discourage spamming of same units. You will need to enable toggle to conserve energy for action or not, to halt moement once energy cap is reached.
+*Enemy reaction fire will deplete movement points according to the duration of the fire.
+*Some extra time can be provided for your evasive mvoement during enemy reaction fire if movement points are set to zero, but this would not trigger anymore further enemy reaction fire.
+
+Everyoen is given regenerable TUs (at half-strength) at when reusing a CP. For groups, the lowest TU member bar amount is used.
+
+
