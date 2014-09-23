@@ -5,7 +5,7 @@ Turn based  combat system games and their features:
 * CodenameSteam (Individuals TeamFluid, CP and phase, Free-roaming grid, Limited to TUs with movement, Unlimited AI reaction, Support Fire, Suppressive Reaction fire)
 * Divinity:OS  (Individuals Queue, Step, Limited to TUs with movement, Limited TU reaction)
 * XCom  (Individuals TeamFluid, Free-roaming grid/Step, Limited to TUs with movement, Limited TU reaction)
-*  Battle academy  (Individuals TeamFluid, Free-roaming grid, Limited to TUs with movement, Limited AI reaction, Suppressive Reaction Fire, Squad unit movement besides individuals)
+*  Battle academy  (Individuals TeamFluid, Free-roaming grid, Limited to action ammo, Limited AI reaction, Suppressive Reaction Fire, Squad unit movement besides individuals)
 
 
 Turn Flow:
