@@ -1,3 +1,5 @@
+(Depeciated)
+
 The combat system for this sRPG combines the likes of Valkyria CHronicles, classic X-Com, and Dragon Age: Origins. Time units are used only only when unit movement occurs. Otherwise, the game's events are literraly paused throughout in most cases, similar to a rogue-like rpg system (where time only passes when movement occurs).
 
 It provides 2 modes of play at the moment:
