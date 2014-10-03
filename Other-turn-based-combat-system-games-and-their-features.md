@@ -2,7 +2,7 @@ Turn based  combat system games and their features:
 -----------------------------------------------------
 * Valkerie Chronicles (CP and phase, Analog, 1 action per turn, Unlimited AI reaction, Support Fire)
 * Shining Ark  (Individuals Queue, Analog, 1 action per turn, Unlimited AI Reaction, Support Fire, Support Movement)
-* CodenameSteam (Individuals TeamFluid, CP and phase, Free-roaming grid, Limited to TUs with movement, Unlimited AI reaction, Support Fire, Suppressive Reaction fire)
+* CodenameSteam (Individuals TeamFluid, CP and phase, Free-roaming grid, Limited to TUs with movement, Unlimited AI reaction, Suppressive Reaction fire)
 * Divinity:OS  (Individuals Queue, Step, Limited to TUs with movement, Limited TU reaction)
 * XCom  (Individuals TeamFluid, Free-roaming grid/Step, Limited to TUs with movement, Limited TU reaction)
 *  Battle academy  (Individuals TeamFluid, Free-roaming grid, Limited to action ammo, Limited AI reaction, Suppressive Reaction Fire, Squad unit movement besides individuals)
