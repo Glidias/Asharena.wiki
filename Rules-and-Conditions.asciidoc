@@ -29,6 +29,11 @@ Ranged lead to range support:
 
 Up to a certain max-cap number of characters are allowed to provide support fire, (3 to 5), depending on the overall party's cohesiveness.
 
+3 main conditions:
+WeapRangeLOF -  for all support units ( in range of target?)
+Like - for all support units except melee support units under melee lead attack (rapport available?)
+WeapLOFCone - for ranged support units (afraid of friendly fire?)
+
 
 Conditions for support linked movement: (a unit gets triggered to join follower-party movement formation)
 ---------------------------------------
