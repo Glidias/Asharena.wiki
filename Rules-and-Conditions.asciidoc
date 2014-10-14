@@ -39,6 +39,7 @@ WeapLOFCone - for ranged support units (in case of friendly fire...do not shoot)
 
 Conditions for support linked movement: (a unit gets triggered to join follower-party movement formation)
 ---------------------------------------
+- Leader must be either a Gamma or Alpha character to lead Beta characters. But Alpha Characters will not follow Gamma characters, so Alpha character should normally lead in such circumstances if Gammas are around. Beta characters can only get other people of the same character class to follow them. There can later be exceptions to these rules depending on friendships being made throughout the course of the game.
 - Must be within a certain "like" distance of the leader or other followers in the formation
 (Breath-first selection)
 
