@@ -1,27 +1,29 @@
-Conditions for Like Distance met:
--------------------------------------
-"Like distance" is still subjected to a fixed maximum distance without LOS consideration. Once "Like distance" is above this distance, it is subjected to LOS considerations.
-
+Legend of conditions:
+---------
+LOS - Line of Sight (subjected to visual range)
+LOF - Line of Fire 
+"Like distance" - The natural communication distance test between characters in battle due to rapport and other factors. It is still subjected to a fixed maximum distance (audible range) without LOS consideration. Once "Like distance" is above this audible distance, it is subjected to LOS considerations.
+FOV - Field of view
 
 Conditions for support fire (ie. multiple units fire on 1 target in the same turn):
 ----------------------------
 Melee lead to Melee support:
-- Must be within weapon  range and field of view to target
+- Must be within weapon range, LOF, and field of view to target
 
 Melee lead  to ranged support:
-- Must be within weapon  range and field of view to target
+- Must be within weapon  range, LOF, and field of view to target
 - Must be within a certain "like" distance from leader
-- Ranged support unit must have clear LOS to target through and through
+- Ranged support unit must have clear LOF to target through and through without friendlies in the way
 
 
 Ranged lead  to melee support:
-- Must be within weapon range and field of view to target
+- Must be within weapon range, LOF, and field of view to target
 - Must be within a certain "like" distance from leader
 
 Ranged lead to range support:
-- Must be within weapon range and field of view to target
+- Must be within weapon range, LOF, and field of view to target
 - Must be within certain short "like" distance from leader
-- Ranged support unit must have clear LOS to target through and through
+- Ranged support unit must have clear LOF to target through and through without friendlies in the way
 
 Up to a certain max-cap number of characters are allowed to provide support fire, (3 to 5), depending on the overall party's cohesiveness.
 
