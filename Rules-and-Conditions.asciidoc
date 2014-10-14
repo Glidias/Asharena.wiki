@@ -1,0 +1,37 @@
+Conditions for Like Distance met:
+-------------------------------------
+"Like distance" is still subjected to a fixed maximum distance without LOS consideration. Once "Like distance" is above this distance, it is subjected to LOS considerations.
+
+
+Conditions for support fire (ie. multiple units fire on 1 target in the same turn):
+----------------------------
+Melee lead to Melee support:
+- Must be within weapon  range and field of view to target
+
+Melee lead  to ranged support:
+- Must be within weapon  range and field of view to target
+- Must be within a certain "like" distance from leader
+- Ranged support unit must have clear LOS to target through and through
+
+
+Ranged lead  to melee support:
+- Must be within weapon range and field of view to target
+- Must be within a certain "like" distance from leader
+
+Ranged lead to range support:
+- Must be within weapon range and field of view to target
+- Must be within certain short "like" distance from leader
+- Ranged support unit must have clear LOS to target through and through
+
+
+Conditions for support linked movement: (a unit gets triggered to join follower-party movement formation)
+---------------------------------------
+- Must be within a certain "like" distance of the leader or other followers in the formation
+(Breath-first selection)
+
+
+Conditions for barrage fire:
+----------------------------
+- Must be within "like" distance of the leader or other followers in the formation (Breath-first selection)
+- Must be in the same class of weaponary for barrage
+
