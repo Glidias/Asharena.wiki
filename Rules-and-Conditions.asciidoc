@@ -1,5 +1,6 @@
 Legend of conditions:
----------
+----------
+
 LOS - Line of Sight (subjected to visual range)
 LOF - Line of Fire 
 "Like distance" - The natural communication distance test between characters in battle due to rapport and other factors. It is still subjected to a fixed maximum distance (audible range) without LOS consideration. Once "Like distance" is above this audible distance, it is subjected to LOS considerations.
