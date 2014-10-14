@@ -23,6 +23,8 @@ Ranged lead to range support:
 - Must be within certain short "like" distance from leader
 - Ranged support unit must have clear LOS to target through and through
 
+Up to a certain max-cap number of characters are allowed to provide support fire, (3 to 5), depending on the overall party's cohesiveness.
+
 
 Conditions for support linked movement: (a unit gets triggered to join follower-party movement formation)
 ---------------------------------------
