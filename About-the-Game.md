@@ -26,10 +26,11 @@ So what do we wish to have for Asharena?
 * **Use of 3D Cover and environment**. A full 3D environment to take advantage off when it comes to obstacles and utilizing cover.
 * **Strategic enemy AI**. They will analyse your movements, habits, and surrounding 3D environment , and than perform any Orders or Actions against you accordingly to try and outflank you. The AI must be programmed to be able to predict what the human player is thinking on a broad strategic level, and attempt to counter and also make a Grand Plan against him, whether it be through turn Actions, or reaction Orders. The AI will have to learn and evolve by figuring out the player's favorite habits, and than change his tactics accordingly as time goes by. This is an ambitious point, though (such AI is never seen in such games which doesn't involve mere passive reaction. Can an AI act human and devise their own strategies based on knowing/guessing another human player's habits/intent?). Which is why PVP is still a necessary fallback.
 * **Possible evolution to fully real-time game** ( Possibility to play the game completely real-time without a turn-based mechanic? This is a consideration given the hybrid nature of the game with it's reaction AI, especially if reaction AI and AI-issued Orders is good enough, it might be more fun for some players that want a more action-oriented game that rewards fast reflexes and thought. However, this would mean AI orders must also be issued to the active player side as well, which can change the type of game to a different one that no longer involves turns (urm.. a bit like Dragon Age with AI mainly reacting/acting to orders). The purpose of a turn-based mechanic, is to compartmentalize and observe AI behaviours in discrete modular moments. Not only has the turn-based enemy reaction AI has to be good enough, the orders being issued by the enemy AI commander, when analysing the situation and 3D environment, should be something that the enemy AI should execute fast enough without affecting CPU performance. This is particularly challenging because the 3D environment is freely-formed, and not based off a grid or anything.
+* Instant fast travel movement of units across surrounding region zones that isn't threatened by enemy fire to speed up turn-based movement process across larger distances/environments (ie. movement to contact situations).
 
 Considered features specific to open-world exploration only:
 
-* **Realistic fast travel routes** Once a place is deemed explored and "safe", a route can be drawn/automatically created from one location to another. Such routes may lie automatically along common roads and passes. Fast travel along this routes is subjected to being "intercepted" by possible encounters, though you can manually travel on foot if you wish to discover new sites.
+* **Realistic fast travel routes** Once a place is deemed explored and "safe", a route can be drawn/automatically created from one location to another. Such routes may lie automatically along common roads and passes. Fast travel along this routes is subjected to being "intercepted" by possible encounters, though you can manually travel on foot if you wish to discover new sites or approach things more stealthily.
 * **Ship exploration/voyaging/party management**. Discovering new islands and sites to set up your party lairs or colonize for your faction. And yes, there's fast-travel routes from known islands to islands, and it can be interrupted by sea-based encounters, though you can manually voyage out over the bare open seas if you wish and discover uncharted islands. There can be some survivalist aspects such as maintaining water/food supplies for your boat party.
 
 What Asharena is NOT:
@@ -44,7 +45,7 @@ What Asharena is NOT:
 * To create the core PVP turn-based tactical combat experience, within a small battle arena. Basically, kill the other enemy team, only. PVP experience would be asyncronous by default, though synchronous could be an option as well.
 
 2nd Milestone: (pvp/singleplayer)
-* To implement exploration scenerios mixed with the PVP turn-based tactical combat over larger maps and terrain that also involves mission objectives to fight for. PVP interaction would most likely be asynchronous as it involves a longer-drawn multiplayer scenerio campaign that involves RPG exploration as well, somewhat like Heroes of Might & Magic.
+* To implement exploration scenerios mixed with the PVP turn-based tactical combat over larger maps and terrain that also involves mission objectives to fight for. PVP interaction would most likely be asynchronous as it involves a longer-drawn multiplayer scenerio campaign that involves RPG exploration as well.
 
 3rd Milestone: (singleplayer-only branch)
 * Include a very basic AI commander to try and behave in place of human players, and include AI encounters with "monster" enemies that are placed around the map, some guarding, some patrolling, etc.. However, don't expect the AI to be formidable/very smart at this time, so expect lots of handicaps and pushovers. 
@@ -57,6 +58,4 @@ ____________
 
 5th Milestone: (singleplayer-only branch)
 * Further improve AI commanders to behave more like human players, able to analyse a free-form 3D environment and the units within it, and thus make their own tactical predictions like a human would.
-
-
 
