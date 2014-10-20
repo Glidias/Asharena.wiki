@@ -2,9 +2,9 @@ Asharena is an action semi-realtime turn-based SRPG game, that involves time pas
 
 At the start of every turn of a player's unit which consist of around six seconds of movement time units on average, the player is given a certain amount of athletic-based stamina points proportional to the amount of health percentage the unit currently has multiplied over the movement time units available for him for that turn. This stamina is used for determining the duration of any athletic activities like jumping/tumble/sprinting, etc. If the player get hit on that turn, the player unit is considered supressed and the unit loses all stamina temporarily on that turn and can no longer sprint/jump/tumble on that turn. They can only jog at the most. On the next turn, they'll have less health due to the hit and thus less stamina. Thus. a wounded unit at the start of it's turn will be unable to sprint/jump/tumble as effectively. They can also lose a certain amount of movement time units when they get hit, if the weapon has stunning/stopping power properties.
 
-The challenge of the player is in being able to take any given route to the intended location on his turn, while at the same time trying to avoid enemy fire.
+The involvement of the player is in being able to take any given route to an intended location on his turn, while at the same time trying to avoid getting hit by enemy fire.
 
-A character has 3 basic defensive stats. These stats often range between 0-1, but can extend beyond 1 to something "beyond exceptional". 
+To help him, the character has 3 basic defensive stats. These stats often range between 0-1, but can extend beyond 1 to something "beyond exceptional". 
 
 1. Evade
 2. Block
@@ -32,7 +32,7 @@ Note that the sheer penetrative power of certain attacks can negate block.
 
 Clamp is to limit the value between 0-1 second by default. Thus, the time of the swing/projectile-travel till impact will affect the unit's ability to respond in a succesful defended against a possible hit. If he sucessfully defended against the strike, then it's considered a "miss". When blocking against ranged attacks, max( clamp(timeTillImpact)+block*.2, .2)  is used instead of the standard clamp method.
 
-For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have greater effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective (down to half of your evasion ability).
+For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have greater effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective (down to half of your evasion ability). Good evaders often make good flankers.
 
 The formula for evading ranged attacks while moving is as follows:
 
