@@ -30,7 +30,7 @@ effectiveBlock = 2*block * clamp(timeTillImpact);
 
 Note that the sheer penetrative power of certain attacks can negate block. 
 
-Clamp is to limit the value between 0-1 by default. Thus, the time of the swing/projectile-travel till impact will affect the unit's ability to respond in a succesful defended against a possible hit. If he sucessfully defended against the strike, then it's considered a "miss". When blocking against ranged attacks, max( clamp(timeTillImpact)+block*.2, .2)  is used instead of the standard clamp method.
+Clamp is to limit the value between 0-1 second by default. Thus, the time of the swing/projectile-travel till impact will affect the unit's ability to respond in a succesful defended against a possible hit. If he sucessfully defended against the strike, then it's considered a "miss". When blocking against ranged attacks, max( clamp(timeTillImpact)+block*.2, .2)  is used instead of the standard clamp method.
 
 For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have greater effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective (down to half of your evasion ability).
 
