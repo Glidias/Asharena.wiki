@@ -1,4 +1,4 @@
-Asharena is a semi-action turn-based game, that involves some of time passing whenever units move on your turn. When time passes, enemy reaction attacks can be triggered on those moving units, similar to Valkyria Chronicles. Unlike Valkyria Chronicles though, anytime there's no movement of units, the game is essentially paused (despite idle animations being played, there are no triggers). The moment a "strike" is deemed to have occured on the player untis that move on that turn, the rolled results of hit/miss are already pre-determined in most circumstances except for a few special cases (more on that later).
+Asharena is a semi-action turn-based game, that involves some of time passing whenever units move on your turn. When time passes, enemy reaction attacks can be triggered on those moving units, similar to Valkyria Chronicles. Unlike Valkyria Chronicles though, anytime there's no movement of units, the game is essentially paused (despite idle animations being played, there are no triggers). The moment a "strike" is deemed to have occured on the player units that move on that turn, the rolled results of hit/miss are already pre-determined in most circumstances except for a few special cases (more on that later).
 
 A character has 3 basic defensive stats. These stats often range between 0-1, but can extend beyond 1 to something "beyond exceptional". 
 
@@ -19,6 +19,10 @@ The formula for this is as follows:
 effectiveEvade = lerp(.25*evade, evade, 1 - dotProduct(movementDirectionVectorNormalizedToJoggingSpeed, enemyNormalizedAttackDirection) );
 
 To put it simply, between 25% of your evade ability and 100% of your evade ability while in jogging speed, is how much you jog in opposition (perpendicular) to the enemy direction of fire. Thus, jogging sideways/zig-zagging against an enemy attack will provide better evasion. Doing this at a speed faster than jogging speed via sprinting or tumbling, will allow you to dodge fire from the enemy better (beyond 100% of your evade ability). 
+
+As you can see, blocking is much easier than dodging/evasion for the average individual, albeit it's slower due to having to move cautiously towards an enemy while blocking with a shield. If a character runs towards an enemy directly without strafing/zig-zagging, he needs to train 4 times as hard to be equally effective in evading enemy's fire while doing this. 
+
+Evasion is also subjected to the speed of the projectile or weapon swing. As such, if it's a bullet, you can't really dodge it effectively either.
 
 Triggering attacks on targets
 ------------------------------
