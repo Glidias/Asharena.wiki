@@ -22,7 +22,7 @@ effectiveEvade = lerp(.25*evade, 2*evade, 1 - dotProduct(movementDirectionVector
 
 To put it simply, between 25% of your evade ability and 200% of your evade ability while in jogging speed, is how much you jog in opposition (perpendicular) to the enemy direction of fire. Thus, jogging sideways/zig-zagging against an enemy attack will provide better evasion. Doing this at a speed faster than jogging speed via sprinting or tumbling, will allow you to dodge fire from the enemy better (beyond 200% of your evade ability). 
 
-As you can see, blocking while facing an enemy is much easier than dodging/evasion for the average individual, albeit it's slower due to having to move cautiously towards an enemy while blocking with a shield. If a character runs straight towards an enemy directly without strafing/zig-zagging, he needs to train around 4 times as hard to be equally effective in evading enemy's fire while doing this. 
+As you can see, blocking while facing an enemy is much easier than dodging/evasion for the average individual, albeit it's slower due to having to move cautiously towards an enemy while blocking with a shield. If a character runs straight towards an enemy directly without strafing/zig-zagging, he needs to train around 4 times as hard in evasion to be equally effective in evading enemy's fire while doing this, compare to just holding a shield. 
 
 Triggering attacks on targets
 ------------------------------
