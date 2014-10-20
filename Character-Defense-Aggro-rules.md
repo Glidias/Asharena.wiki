@@ -26,7 +26,7 @@ effectiveBlock = 2*block * max( clamp(timeTillImpact)+block*.2, .2);
 
 Note that the sheer penetrative power of certain attacks can negate block. 
 
-Clamp is to limit the value between 0-1 by default, which means between 0 to 1 seconds in the 1st context context in the 2nd context. Thus, the time of the swing/projectile-travel till impact will determine your ability to respond in either blocking or defending.
+Clamp is to limit the value between 0-1 by default. Thus, the time of the swing/projectile-travel till impact will determine your ability to respond in either blocking or defending.
 
 For Evade while moving against melee units, you need to face the enemy's direction of attack as well to be able to evade. This uses 100% of your evasion ability.
 
