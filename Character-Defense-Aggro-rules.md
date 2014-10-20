@@ -12,19 +12,33 @@ A character has 3 basic defensive stats. These stats often range between 0-1, bu
 
 These stats is affected accordingly based on the type of character, training, and combination of equipment he uses. For example, holding and training with a shield can provide more block for the character. Carrying and training with a parrying type of weapon can improve parry. Training via reflexes/dodging/acrobatics can help improve the characters's evade. Certain type of heavy equipment like tower shields can obviously negatively affect evade due to their size and weight, but provides huge amounts of block. Different characters have varying balances between evade/block/parry accordingly, therefore determining the kind of movement tactics they would often best adopt in combat.
 
-If enemy attacks is triggered while you are doing quick movements like jogging, sprinting, jumping or tumbling, Evade is used. If your movement is slow like cautious-walking or crouch-walking or side-stepping/back-pedaling, than Block is used. In such circumstances, your blocking mechanism (eg. a shield) is often raised up already, and doesn't require any reaction on your part.
+If enemy attacks is triggered while you are doing quick movements like jogging, sprinting, quick-strafing, jumping or tumbling, Evade is used. If your movement is slow like cautious-walking or crouch-walking or side-stepping/back-pedaling, than Block is used. In such circumstances, your blocking mechanism (eg. a shield) is often raised up already, and doesn't require much blocking movement reaction on your part.
 
-Block while moving requires you to face the enemy's direction of attack (at the point where the enemy's strike was triggered) for it to work. You always receive a x2 block defense bonus against ranged enemies in such a situation, but no bonus against melee targets. As such, if you want to block while approaching directly straight towards an enemy, you have to use cautious movement. So, you cannot see a view an incoming projectile and quickly turn to face it to block it in this game, since the projectile/swing was already pre-rolled to either hit/miss accordingly. You'd have to adopt a cautious moving blocking strategy beforehand in order to successfully block, otherwise, evasion will be used.
+However, blocking while moving requires you to face the enemy's direction of attack (at the point where the enemy's strike was triggered) for it to work. You always receive over x2 block defense bonus against ranged enemies in such a situation, but no bonus against melee targets. As such, if you want to block while approaching directly straight towards an enemy, you have to use cautious movement. So, you cannot see a view an incoming projectile and quickly turn to face it to block it in this game, since the projectile/swing was already pre-rolled to either hit/miss accordingly. You'd have to adopt a cautious moving blocking strategy beforehand in order to successfully block, otherwise, evasion will be used.
 
-Note that the sheer penetrative power of certain attacks can negate block.
+The formula for blocking against melee attacks while moving is as follows:
+
+effectiveEvade = block * clamp(timeTillImpact);
+
+The formula for blocking against ranged attacks while moving is as follows:
+
+effectiveEvade = 2*block * max( clamp(timeTillImpact)+block*.2, .2);  
+
+Note that the sheer penetrative power of certain attacks can negate block. 
+
+Clamp is to limit the value between 0-1 by default, which means between 0 to 1 seconds in the 1st context context in the 2nd context. Thus, the time of the swing/projectile-travel till impact will determine your ability to respond in either blocking or defending.
 
 For Evade while moving against melee units, you need to face the enemy's direction of attack as well to be able to evade. This uses 100% of your evasion ability.
 
+The formula for evading melee attacks while moving is as follows:
+
+effectiveEvade = evade * clamp(timeTillImpact);
+
 For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective.
 
-The formula for this is as follows:
+The formula for evading ranged attacks while moving is as follows:
 
-effectiveEvade = lerp(.5*evade, 2*evade, 1 - abs(dotProduct(movementDirectionVectorNormalizedToJoggingSpeed, enemyAttackDirectionNormalizedToJoggingSpeed)) );
+effectiveEvade = lerp(.5*evade, 2*evade, 1 - abs(dotProduct(movementDirectionVectorNormalizedToJoggingSpeed, enemyAttackDirectionNormalizedToJoggingSpeed)) ) * clamp(timeTillImpact);
 
 To put it simply, between 50% of your evade ability and 200% of your evade ability while in jogging speed, is how much you jog in opposition (perpendicular) to the ranged enemy direction of fire. Thus, jogging sideways/zig-zagging against an enemy attack will provide better evasion. Doing this at a speed faster than jogging speed via sprinting or tumbling, will allow you to dodge fire from the enemy better (beyond 200% of your evade ability). 
 
