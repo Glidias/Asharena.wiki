@@ -18,11 +18,11 @@ However, blocking while moving requires you to face the enemy's direction of att
 
 The formula for blocking against melee attacks while moving is as follows:
 
-effectiveEvade = block * clamp(timeTillImpact);
+effectiveBlock = block * clamp(timeTillImpact);
 
 The formula for blocking against ranged attacks while moving is as follows:
 
-effectiveEvade = 2*block * max( clamp(timeTillImpact)+block*.2, .2);  
+effectiveBlock = 2*block * max( clamp(timeTillImpact)+block*.2, .2);  
 
 Note that the sheer penetrative power of certain attacks can negate block. 
 
