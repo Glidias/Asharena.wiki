@@ -19,8 +19,10 @@ However, blocking while moving requires you to face the enemy's direction of att
 The formula for blocking against melee or ranged attacks (while standing ground or in the midst of attacking) is based off the typical formulas of combat:
 
 effectiveBlock = block * clamp(timeTillImpact);
+
 effectiveEvade = evade * clamp(timeTillImpact);
-effectiveParry = parrry * clamp(timeTillImpact);
+
+effectiveParry = parry * clamp(timeTillImpact);
 
 The formula for blocking against ranged attacks while moving is as follows:
 
