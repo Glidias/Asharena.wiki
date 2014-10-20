@@ -16,9 +16,11 @@ If enemy attacks is triggered while you are doing quick movements like jogging, 
 
 However, blocking while moving requires you to face the enemy's direction of attack (at the point where the enemy's strike was triggered) for it to work. You always receive over x2 block defense bonus against ranged enemies in such a situation, but no bonus against melee targets. As such, if you want to block while approaching directly straight towards an enemy, you have to use cautious movement. So, you cannot see a view an incoming projectile and quickly turn to face it to block it in this game, since the projectile/swing was already pre-rolled to either hit/miss accordingly. You'd have to adopt a cautious moving blocking strategy beforehand in order to successfully block, otherwise, evasion will be used.
 
-The formula for blocking against melee attacks while moving is as follows:
+The formula for blocking against melee or ranged attacks (while standing ground or in the midst of attacking) is based off the typical formulas of combat:
 
 effectiveBlock = block * clamp(timeTillImpact);
+effectiveEvade = evade * clamp(timeTillImpact);
+effectiveParry = parrry * clamp(timeTillImpact);
 
 The formula for blocking against ranged attacks while moving is as follows:
 
@@ -26,15 +28,9 @@ effectiveBlock = 2*block * max( clamp(timeTillImpact)+block*.2, .2);
 
 Note that the sheer penetrative power of certain attacks can negate block. 
 
-Clamp is to limit the value between 0-1 by default. Thus, the time of the swing/projectile-travel till impact will determine your ability to respond in either blocking or defending.
+Clamp is to limit the value between 0-1 by default. Thus, the time of the swing/projectile-travel till impact will affect the unit's ability to respond in a succesful defense against a possible hit. If he sucessfully defended against the strike, then it's considered a "miss".
 
-For Evade while moving against melee units, you need to face the enemy's direction of attack as well to be able to evade. This uses 100% of your evasion ability.
-
-The formula for evading melee attacks while moving is as follows:
-
-effectiveEvade = evade * clamp(timeTillImpact);
-
-For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective.
+For Evade while moving against ranged units, it doesn't require you to directly face the enemy's direction of attack, but instead requires you to move in the direction PERPENDICULAR to to enemy's direction of attack (simulating a "moving" target that is harder to hit) to have greater effect. The quicker you move in that direction (eg. via sprinting/tumbling) instead of jogging at the time the weapon was triggered to fire or strike, the more effective the evade is. If you move directly along the direction of enemy's attack, than it won't be as effective (down to half of your evasion ability).
 
 The formula for evading ranged attacks while moving is as follows:
 
