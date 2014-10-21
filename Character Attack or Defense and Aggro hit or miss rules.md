@@ -60,7 +60,7 @@ Overall Chance to get hit is based off:
 * Character's defense stat against time till impact 
 * Ranged Weapon Accruacy Cone if any (usually neglible once upclose)
 * Cover obstacles (% of body exposed to fire)
-* Crouching? (75%)
+* Crouching/prone while moving? (75% or 50%)
 
 All percentages are multiplied over the base percentage value to give the final chance to hit.
 
