@@ -51,3 +51,20 @@ Parry may only end up being used when attempting to attack a melee enemy that ha
 Reaction Clamour:
 --------------------------
 After a player-triggered attack is made on an enemy target, the target will attempt to retailiate if possible. After which, there's a surrounding "reaction-clamour", where other enemies will attempt to react within the margin of time used to trigger that attack by striking at the player attacker if possible. At the same time, up to 2-3 (and maybe up to 5) allies that are near enough to the player attacker , will attempt to support-strike (aka. assist strike) and attempt to injure the target further, similar to Valkyria Chronicles. Unlike Valkyria CHronicles though, all other surrounding enemies can also react. So, it's a 2-way exchange of fire in many circumstances. During reaction-clamour, you don't receivbe any defensive bonuses for block (instead of x2), since you are stationery in the midst of recovering from the strike you just made and not fully focused on defense. Reaction-clamour attacks from both sides do not deal critical damage, whether it be melee or ranged.
+
+
+Overall Chance to get hit is based off:
+------------------------------------
+
+* Facing awareness factor 75% - 100% (base percentage value from fully-aware to unaware facing)
+* Character's defense stat against time till impact 
+* Ranged Weapon Accruacy Cone if any (usually neglible once upclose)
+* Cover obstacles (% of body exposed to fire)
+* Crouching? (75%)
+
+All percentages are multiplied over the base percentage value to give the final chance to hit.
+
+When a character is standing ground:
+--------------------
+If character is fully defending, 200% of block ability  may be used (or 100% of evasion ability) depending on which is higher.
+If character is not fully defending (ie. in the midst of attacking), 100% of block/parry/evade ability may be used, depending on the timing and the character's training.
