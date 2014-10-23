@@ -36,9 +36,9 @@ For Evade while moving against ranged units, it doesn't require you to directly 
 
 The formula for evading ranged attacks while moving is as follows:
 
-effectiveEvade = lerp(.5*evade, 2*evade, 1 - abs(dotProduct(movementDirectionVectorNormalizedToJoggingSpeed, enemyAttackDirectionNormalizedToJoggingSpeed)) ) * clamp(timeTillImpact);
+effectiveEvade = lerp(.5*evade, 2*evade, 1 - abs(dotProduct(movementDirectionNormalized, enemyAttackDirectionNormalized)) ) * currentSpeed/joggingSpeed * clamp(timeTillImpact);
 
-To put it simply, between 50% of your evade ability and 200% of your evade ability while in jogging speed, is how much you jog in opposition (perpendicular) to the ranged enemy direction of fire. Thus, jogging sideways/zig-zagging against an enemy attack will provide better evasion. Doing this at a speed faster than jogging speed via sprinting or tumbling, will allow you to dodge fire from the enemy better (beyond 200% of your evade ability). 
+To put it simply, between 50% of your evade ability and 200% of your evade ability while in jogging speed, is how much you jog in opposition (perpendicular) to the ranged enemy direction of fire. Thus, jogging sideways/zig-zagging against an enemy attack will provide better evasion. Doing this at a speed faster than jogging speed via sprinting or tumbling, will allow you to dodge fire from the enemy better (possibly beyond 200% of your evade ability). 
 
 As you can see, blocking while facing a ranged enemy is much easier than dodging/evasion for the average individual, albeit it's slower due to having to move cautiously towards an enemy while blocking with a shield. If a character runs straight towards an enemy directly without strafing/zig-zagging, he needs to train around 4 times as hard in evasion (50% bonus x 4) to be equally effective in evading enemy's fire while doing this, compare to just holding a shield and moving forward slowly (200% bonus). Training requires discipline and skill, compared to the use of equipment which often gives the bonus automatically. However, having high evasion (at least training double effort on it) is often good in many circumstances where a shield or frontal awareness is not available (eg. such as retreating) from ranged enemies.
 
