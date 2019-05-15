@@ -33,4 +33,4 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 
 (Future consideration:)
 - Static LOD batching LRU Cache for loading/unloading
-- Global Compile time flags for Configurable Per Node/Per Object Culling/LODs
+- Global production Compile time flags for Configurable Per Node/Per Object Culling/LODs,to standardise builds/avaiable configurations.
