@@ -11,7 +11,7 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 
 # Integrated Batching/LOD/Culling system
 
-## Bounding Volume Hierachy (BVH) Tree for Dynamic/Static Batched Culling and Level of Detail (LOD) to handle rendering of massive amounts of repeatable objects.
+## Bounding Volume Hierachy (BVH) Tree for Dynamic/Static Batched Culling and/or Level of Detail (LOD) to handle rendering of massive amounts of repeatable objects.
 
 ### Specs:
 
