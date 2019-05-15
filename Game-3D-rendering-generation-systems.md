@@ -20,12 +20,13 @@ Game 3D systems:
 - Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
 - LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for object(s) in it. (or consider custom function?)
 - Frame coherance culling vs LOD: LOD considers culling of nodes in current frame, only updating LOD of non-culled nodes for frame. Culling updates per frame that turn on objects, will check what LOD batch to load for object if last LOD timestamp update is "outdated" as well. 
-- Frame coherance hierchical culling/LOD update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree. 
+- Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree. 
 - Configurable minimum objects per node or threshold bounding leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leafs.
 - Configurable Per Node/Per Object Culling or No Culling
 - Configurable Per Node/Per Object LOD or implicit No LOD: (ie. if only 1 LOD object is used, then no LOD updates are required)
-- Configurable Maximum Bounding Group Size(s) for LODs to avoid further individual node/object processing down BVH tree at the cost of using conservative `maxLOD` value for all objects under tree with less granular per object/node LOD processing. If current viewing `maxLOD` value of node remains the same as earlier, no need to update LODs further down the tree as it remained the same since last frame.
+- Configurable Maximum Bounding Group Size for each LOD to avoid further individual node/object processing down BVH tree at the cost of using conservative `maxLOD` value for all objects under tree with less granular per object/node LOD processing. 
 - Static batching of (typically lowest/low-end) LODs given configurable Maximum Bounding Group Size for each LOD level to swap out to static model batches.
+- Frame coherance for Maximum Bounding Group Size LODs: If current viewing `maxLOD` value of node remains the same as last update with it's bounds not exceeding Maximum Bounding Group Size, then it will not need to visit further down the tree to perform any LOD updates.
 - Can set BVH Tree for Collision or/and Raycast checking as well. 
 - Future support for use of web workers for LOD routine
 
