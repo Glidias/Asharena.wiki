@@ -32,5 +32,5 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - Future support for use of web workers for LOD routine
 
 (Future consideration:)
-- Static batching buffer, loading/unloading  on a LRU basis
+- Static batching LRU Cache for loading/unloading
 
