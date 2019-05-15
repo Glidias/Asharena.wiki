@@ -5,7 +5,7 @@ Game 3D systems:
 # Object population/procedural generation system
 
 - Mass random placement of objects within 2D polygon regions at configurable uniform densities.
-- May define 2D polygonal regions as as colored pixels on image reference.
+- May define 2D polygonal regions as as colored pixels on image reference with varying tolerances. (or consider custom function?)
 - Form randomly generated city districts and other procedural layouts within region.
 - Integrate with height map or fixed height map setting.
 
