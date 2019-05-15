@@ -18,7 +18,7 @@ Game 3D systems:
 - LOD updates frequency done on seperate configurable camera movement distance interval.
 - LOD distance thresholds (by below stipulated maximum distances per threshold)
 - Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
-- LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for object(s) in it. (or consider custom function?)
+- LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for all object(s) in it. (or consider custom function?)
 - Frame coherance culling vs LOD: LOD considers culling of nodes in current frame, only updating LOD of non-culled nodes for frame. Culling updates per frame that turn on objects, will check what LOD batch to load for object if last LOD timestamp update is "outdated" as well. 
 - Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree. 
 - Configurable minimum objects per node or minimum bounding threshold leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leaf nodes.
