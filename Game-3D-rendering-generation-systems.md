@@ -21,7 +21,7 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for all object(s) in it. (or consider custom distance function?)
 - Frame coherance culling vs LOD: LOD considers culling of nodes in current frame, only updating LOD of non-culled nodes for frame. Culling updates per frame that turn on objects, will check what LOD batch to load for object if last LOD timestamp update is "outdated" as well. 
 - Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree. 
-- Frame coherance for lowest maxLOD reached: If current viewing `maxLOD` value of node is at it's lowest possible LOD at zero `0` and hasn't changed since last frame, then it will not need to visit further down the tree to perform any LOD updates.
+- Frame coherance for lowest `maxLOD` reached: If current viewing `maxLOD` value of node is at it's lowest possible LOD at zero `0` and hasn't changed since last frame, then it will not need to visit further down the tree to perform any LOD updates.
 - Configurable minimum objects per node or minimum bounding threshold leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leaf nodes.
 - Configurable Per Node/Per Object Culling or No Culling
 - Configurable Per Node/Per Object LOD or implicit No LOD: (ie. if only 1 LOD object is used, then no LOD updates are required)
