@@ -1,6 +1,6 @@
-Game 3D systems:
+3D Game environment systems:
 ------------------
-
+Rudimentary stuff, really....
 
 # Object population/procedural generation system
 
