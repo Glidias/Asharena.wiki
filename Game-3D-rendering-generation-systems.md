@@ -1,6 +1,6 @@
 3D Game environment systems:
 ------------------
-Rudimentary stuff, really....
+Rudimentary stuff, really. Specs include the features/considerations used in the implementation.
 
 # Object population/procedural generation system
 
