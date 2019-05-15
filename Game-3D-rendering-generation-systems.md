@@ -1,0 +1,31 @@
+Game 3D systems:
+------------------
+
+
+# Object population/procedural generation system
+
+- Mass random placement of objects within 2D polygon regions at configurable uniform densities.
+- May define 2D polygonal regions as as colored pixels on image reference.
+- Form randomly generated city districts and other procedural layouts within region.
+- Integrate with height map or fixed height map setting.
+
+# Integrated Batching/LOD/Culling system
+
+## Bounding Volume Hierachy (BVH) Tree for Dynamic/Static Batched Culling and Level of Detail (LOD) to handle rendering of massive amounts of repeatable objects.
+
+### Specs:
+
+- LOD updates frequency done on seperate configurable camera movement distance interval.
+- LOD distance thresholds (by below stipulated maximum distances per threshold)
+- Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
+- LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for object(s) in it. (May want to consider different distance functions for this in the future if needed, but likely not necessary)
+- Frame coherance culling vs LOD: LOD considers culling of nodes in current frame, only updating LOD of non-culled nodes for frame. Culling updates per frame that turn on objects, will check what LOD batch to load for object if last LOD timestamp update is "outdated" as well. 
+- Frame coherance hierchical culling/LOD update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to update further down the tree. 
+- Configurable minimum objects per node or threshold bounding leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leafs.
+- Configurable Per Node/Per Object Culling or No Culling
+- Configurable Per Node/Per Object LOD or implicit No LOD: (ie. if only 1 LOD object is used, then no LOD updates are required)
+- Configurable Maximum Bounding Group Size(s) for LODs to avoid further individual node/object processing down BVH tree at the cost of using conservative `maxLOD` value for all objects under tree with less granular per object/node LOD processing. If current viewing `maxLOD` value of node remains the same as earlier, no need to update LODs further down the tree as it remained the same since last frame.
+- Static batching of (typically lowest/low-end) LODs given configurable Maximum Bounding Group Size for each LOD level to swap out to static model batches.
+- Can set BVH Tree for Collision or/and Raycast checking as well. 
+- Future support for use of web workers for LOD routine
+
