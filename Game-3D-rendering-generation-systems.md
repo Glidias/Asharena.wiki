@@ -24,7 +24,7 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - Frame coherance for lowest possible `maxLOD`: If current viewing `maxLOD` value of node is at it's lowest possible LOD at zero `0` and hasn't changed since last frame, then it will not need to visit further down the tree to perform any LOD updates.
 - Configurable minimum objects per node or minimum bounding threshold leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leaf nodes.
 - Configurable Per Node/Per Object Culling or No Culling
-- Configurable Per Node/Per Object LOD or implicit No LOD: (ie. if only 1 LOD object is used, then no LOD updates are required)
+- Configurable Per Node/Per Object LOD or implicit No LOD: (ie. if only 1 LOD object is used, then no LOD updates are required).
 - Configurable Maximum Bounding Group "Size" for each LOD to avoid further individual node/object processing down BVH tree at the cost of using conservative `maxLOD` value for all objects under tree with less granular per object/node LOD processing. 
 - Static batching of (typically lowest/low-end) LODs given configurable Maximum Bounding Group Size for each LOD level to swap out to static model batches up to a maximum LOD level.
 - Frame coherance for Maximum Bounding Group Size LODs: If current viewing `maxLOD` value of node remains the same as last update with it's bounds not exceeding Maximum Bounding Group Size, then it will not need to visit further down the tree to perform any LOD updates.
@@ -33,4 +33,4 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 
 (Future consideration:)
 - Static LOD batching LRU Cache for loading/unloading
-
+- Global Compile time flags for Configurable Per Node/Per Object Culling/LODs
