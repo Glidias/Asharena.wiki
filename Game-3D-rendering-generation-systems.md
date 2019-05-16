@@ -4,9 +4,9 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 
 # Object population/procedural generation system
 
-- Mass random placement of objects within 2D polygon regions at configurable random uniform densities.
-- Integrate with height map or use fixed height value setting. (or consider custom function?)
-- May define 2D polygonal regions as as colored pixels on image reference with varying tolerances. (or consider custom function?)
+[ ] Mass random placement of objects within 2D polygon regions at configurable random uniform densities.
+[ ] Integrate with height map or use fixed height value setting. (or consider custom function?)
+[ ] May define 2D polygonal regions as as colored pixels on image reference with varying tolerances. (or consider custom function?)
 - Form randomly generated city districts (and other procedural layouts in the future) within defined 2D polygonal region.
 
 # Integrated Batching/LOD/Culling system
@@ -15,12 +15,12 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 
 ### Specs:
 
+[ ] Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
+[ ] Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree for visibility updates that didn't change since last frame. 
 - LOD updates frequency done on seperate configurable camera movement distance interval.
 - LOD distance thresholds (by below stipulated maximum distances per threshold)
-- Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
 - LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for all object(s) in it. (or consider custom distance function?)
 - Frame coherance coupled culling and LOD: LOD updates considers culling of nodes/objects in current frame , only updating LOD of non-culled "visible" nodes/objects for that frame. For culling updates per frame that turn on visibility of objects or nodes, it will re-determine what LODs to show  for objects under it if last LOD update timestamp under node/object is found to be "outdated".
-- Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree for visibility updates that didn't change since last frame. 
 - Frame coherance for lowest possible `maxLOD`: If current viewing `maxLOD` value of node is at it's lowest possible LOD at zero `0` and hasn't changed since last frame, then it will not need to visit further down the tree to perform any LOD updates.
 - Configurable minimum objects per node or minimum bounding threshold leaf size per node to reduce size of BVH tree at the cost of configurable linear processing of objects at leaf nodes.
 - Configurable Per Node/Per Object Culling or No Culling
