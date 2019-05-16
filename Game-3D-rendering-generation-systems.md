@@ -7,7 +7,7 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - [ ] Mass random placement of objects within 2D polygon regions at configurable random uniform densities.
 - [ ] Integrate with height map or use fixed height value setting. (or consider custom function?)
 - [ ] May define 2D polygonal regions as as colored pixels on image reference with varying tolerances. (or consider custom function?)
-- Form randomly generated city districts (and other procedural layouts in the future) within defined 2D polygonal region.
+- Form randomly generated city/town/village/house districts (and other procedural layouts in the future) within defined 2D polygonal region.
 
 # Integrated Batching/LOD/Culling system
 
