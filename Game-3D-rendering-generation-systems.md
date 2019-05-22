@@ -33,5 +33,5 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - Future support for use of web workers for LOD routine
 
 (Future consideration:)
-- Static LOD batching LRU Cache for loading/unloading
+- Static LOD batching LRU Cache for loading/unloading of static batch lod meshes
 - Global production Compile time flags for Configurable Per Node/Per Object Culling/LODs,to standardise builds/avaiable configurations.
