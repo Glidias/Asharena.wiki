@@ -33,5 +33,5 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - Future support for use of web workers for LOD routine
 
 (Future consideration:)
-- Static LOD batching LRU Cache for loading/unloading of static batch lod meshes
+- Static LOD batching LRU Cache for loading/unloading of static batch lod meshes. (if streaming infinitely large worlds, this is a consideration)
 - Global production Compile time flags for Configurable Per Node/Per Object Culling/LODs,to standardise Haxe output builds/available configurations.
