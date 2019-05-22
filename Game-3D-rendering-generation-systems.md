@@ -16,7 +16,7 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 ### Specs:
 
 - [x] Hierchical Frustum Culling Per Node: Only checks the necessary frustum planes recursing down the tree, or skip it altogether once a node's bounds is conservatively detected to be fully within camera.
-- [x] Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree for visibility updates that didn't change since last frame. All further culling processing of objects only occurs if there is a direct change of visibility to any of the given nodes/objects needed to be culled, and thus doesn't necessarily happen every frame.
+- [x] Frame coherance hierchical culling update: If current node's culling value is `-1` (fully outside camera) or `0` (fully inside camera) and that value was the same since last frame update, no need to visit further down the tree for visibility updates that didn't change since last frame. All further culling processing of objects only occurs if there is a direct change of visibility to any of the given nodes/objects needed to be culled, and thus doesn't necessarily happen every frame if visibility states remain unchanged.
 - [ ] LOD updates frequency done on seperate configurable camera movement distance interval.
 - [ ] LOD distance thresholds (by below stipulated maximum distances per threshold)
 - [ ] LOD processing per node as simplistic conservative distance to bounds check to determine highest possible `maxLOD` level for all object(s) in it. (or consider custom distance function?)
