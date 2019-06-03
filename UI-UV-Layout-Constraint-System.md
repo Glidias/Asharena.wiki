@@ -27,8 +27,8 @@ Applied ratio tranformation of position along given dimension:
 
 Mapping positions from point scaling constraints:
 
-- pivot uv = origin uv + ( pivot uv - origin uv) * ratioUV  // given origin uv point scaling constraint (that defines pivot uv)
-- point uv = pivot uv + (point uv - pivot uv) * ratioUV	// given shape-scaling pivot uv point scaling constraint
+- mapped pivot uv = origin uv + ( pivot uv - origin uv) * ratioUV  // given origin uv point scaling constraint (that defines pivot uv)
+- mapped point uv = mapped pivot uv + (point uv - pivot uv) * ratioUV	// given shape-scaling pivot uv point scaling constraint
 
 As can be seen, without any minD/maxD constraints applied, the prepped UV coordinates of a layout region will remain the same when the screen resizes. 
 ______
