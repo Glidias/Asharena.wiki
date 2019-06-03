@@ -23,7 +23,7 @@ Applied ratio tranformation of position along given dimension:
 - ratioD = 1/scaleD * min(scaleD, maxD) // if (maxD >= 1)
 - translatedUorV = currentUorV * ratioD
 
-As can be seen, without any minD/maxD constraints applied, the UV coordinates of a layout region will remain the same when the screen resizes. 
+As can be seen, without any minD/maxD constraints applied, the prepped UV coordinates of a layout region will remain the same when the screen resizes. 
 ______
 
 ### Border Constraints: 
