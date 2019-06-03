@@ -16,10 +16,12 @@ A Point Scale Constraint consist of single Vector representing a pivot position 
 Use a min/max of 1/1 respectively to enforced fixed scaling distance (along the respective x/y dimension) from current the pivot point. Use a range like 0.75/1.5, eg.to allow a a certain allowable range of scaling. 
 
 Formulas: (from current reference screen dimensions)
+
 Applied ratio tranformation of position along given dimension: 
-ratioD = 1/scaleD * max(scaleD, minD) // if (minD <= 1)
-ratioD = 1/scaleD * min(scaleD, maxD) // if (maxD >= 1)
-translatedUorV = currentUorV * ratioD
+
+- ratioD = 1/scaleD * max(scaleD, minD) // if (minD <= 1)
+- ratioD = 1/scaleD * min(scaleD, maxD) // if (maxD >= 1)
+- translatedUorV = currentUorV * ratioD
 
 As can be seen, without any constraints applied, the UV coordinates of a layout region will remain the same when the screen resizes. 
 ______
