@@ -7,7 +7,7 @@ ________
 
 ### Point Scale Constraints : 
 
-(Up to 2. One for definin the local origin pivot for scaling the current layout region shape itself using local UV cooordinate within layout region's box, the other for defining that origin pivot's position itself via another (parent/global screen UV coordinate by default).
+(Up to 2. One for defining the local origin pivot for scaling the current layout region shape itself using local UV cooordinate within layout region's box, the other for defining that origin pivot's position itself via another (parent/global screen UV coordinate by default).
 
 Simply put, one constraints **how** a shape is scaled, the other constraints **where** a shape is scaled from.
 
