@@ -44,6 +44,8 @@ ________
 
 Aspect constraint consist of a min/max range number indicating the allowed Width/Height aspect ratio relative to the current prepped aspect ratio of the layout region. 
 
-This will clamp the final layout region's shape to the allowed aspect ratio range, taking into consideration any existing Point Scale Constraint's local origin pivot used for re-scaling of the shape to match the Aspect ratio constraint.
+This will clamp the final layout region's shape to the allowed aspect ratio range, taking into consideration any existing Point Scale Constraint's local origin pivot used for re-scaling of the shape to match the Aspect ratio constraint. 
+
+At the same time, it contains a boolean flag to consider affecting any  Point Scale Constraint (if any) being assigned for the local origin shape-scaling pivot itself, and will ensure the positioning of that local origin pivot for the shape to be scaled, follows that this given aspect ratio scaling constraint. In this case, if there is a Point Scale Constraint defined for the shape's local origin pivot itself beforehand, it'll checks whether such an Aspect constraint is available and ensure the local origin shape scaling pivot (where the layout region's shape should oroginate/scale from), is placed at the correct location taking into account the aspect ratio constraints.
 
 Use a min/max of 1/1 respectively to enforce the current aspect ratio found in the prepped dimensions of the layout region. Use a range like 0.75/1.5, eg. to allow a a certain allowable range of aspect ratio that might occur when non-uniformly scaling the parent's size canvas.
