@@ -5,7 +5,9 @@ It approaches the matter under a given convention:
 
 ________
 
-Point Scale Constraints :  (Up to 2. One for definin the local origin pivot for scaling the current layout region shape itself using local UV cooordinate within layout region's box, the other for defining that origin pivot's position itself via another (parent/global screen UV coordinate by default).
+### Point Scale Constraints : 
+
+(Up to 2. One for definin the local origin pivot for scaling the current layout region shape itself using local UV cooordinate within layout region's box, the other for defining that origin pivot's position itself via another (parent/global screen UV coordinate by default).
 
 Simply put, one constraints **how** a shape is scaled, the other constraints **where** a shape is scaled from.
 
@@ -22,7 +24,9 @@ translatedUorV = currentUorV * ratioD
 As can be seen, without any constraints applied, the UV coordinates of a layout region will remain the same when the screen resizes. 
 ______
 
-Border Constraints: (Up to 4. One for each cardinal side: top, right, bottom, left)
+### Border Constraints: 
+
+(Up to 4. One for each cardinal side: top, right, bottom, left)
 
 Each border constraint  indicates the need to stretch or clamp a particular border of the layout region to it's repsective screen parent's border, using any margins currently found on the prepped layout. It consist of a min/max range numbers to indicate relatively how much of spacing can vary for a given border.
 
@@ -32,7 +36,9 @@ Use a min/max of 1/1 respectively to enforced fixed dimension border spacing fro
 
 ________
 
-Aspect Constraints: (Only 1)
+Aspect Constraints:
+
+(Only 1)
 
 Aspect constraint consist of a min/max range number indicating the allowed Width/Height aspect ratio relative to the current prepped aspect ratio of the layout region. 
 
