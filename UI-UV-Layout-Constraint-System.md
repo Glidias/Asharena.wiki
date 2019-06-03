@@ -11,6 +11,8 @@ ________
 
 Simply put, one constraints **how** a shape is scaled, the other constraints **where** a shape is scaled from.
 
+For the latter point scale case, you may opt to dynamically use a sibling layout region's local UV coordinate as reference for determining the matching parent screen's UV coordinate, assuming the sibling layout is set to resolve it's constraints earlier beforehand)
+
 A Point Scale Constraint consist of single Vector representing a pivot position used as the scaling origin, and an AABB constraint to specify minimum/maximum scales allowed relative to that pivot position from the prepped layout. When min/max scale values are included, it acts like a leash to determine how far or how close points can be translated in relation to the mapped origin's position when a resizing of the screen is applied, causing a scale to be applied from the original prepped reference screen size, but clamped within any given min/max limits. 
 
 Use a min/max of 1/1 respectively to enforced fixed scaling distance (along the respective x/y dimension) from current the pivot point. Use a range like 0.75/1.5, eg.to allow a a certain allowable range of scaling. 
