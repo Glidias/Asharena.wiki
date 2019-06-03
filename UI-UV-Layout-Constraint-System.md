@@ -44,4 +44,6 @@ ________
 
 Aspect constraint consist of a min/max range number indicating the allowed Width/Height aspect ratio relative to the current prepped aspect ratio of the layout region. 
 
+This will clamp the final layout region's shape to the allowed aspect ratio range, taking into consideration any existing Point Scale Constraint's local origin pivot used for re-scaling of the shape to match the Aspect ratio constraint.
+
 Use a min/max of 1/1 respectively to enforce the current aspect ratio found in the prepped dimensions of the layout region. Use a range like 0.75/1.5, eg. to allow a a certain allowable range of aspect ratio that might occur when non-uniformly scaling the parent's size canvas.
