@@ -29,7 +29,6 @@ Rudimentary stuff, really. Specs include the features/considerations used in the
 - [ ] Static batching of (typically lowest/low-end) LODs given configurable Maximum Bounding Group Size for each LOD level to swap out to static model batches up to a maximum LOD level.
 - [ ] Frame coherance for Maximum Bounding Group Size LODs: If current viewing `maxLOD` value of node remains the same as last update with it's bounds not exceeding Maximum Bounding Group Size, then it will not need to visit further down the tree to perform any LOD updates.
 - Can set BVH Tree for Collision or/and Raycast checking as well. 
-- LOD custom shader overwrites 
 - Future support for use of web workers for LOD routine
 
 (Future consideration:)
