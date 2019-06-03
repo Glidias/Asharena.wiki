@@ -31,6 +31,10 @@ Mapping positions from point scaling constraints:
 - mapped point uv = mapped pivot uv + (point uv - pivot uv) * ratioUV	// given shape-scaling pivot uv point scaling constraint
 
 As can be seen, without any minD/maxD constraints applied (ratioD/ratioUV remains as 1),  the prepped UV coordinates of a layout region will remain the same when the screen resizes. 
+
+Other aspects of Point Scaling Constraints:
+(Additional feature...possibly yagni but easy to implement):
+Scaling ratio constraint along x/y that can be used to scale things up by a higher/lower rate. This can be used to determine weighted scales between elements.
 ______
 
 ### Border Constraints: 
