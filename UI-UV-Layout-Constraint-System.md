@@ -23,6 +23,11 @@ Applied ratio tranformation of position along given dimension:
 - ratioD = 1/scaleD * min(scaleD, maxD) // if (maxD >= 1)
 - translatedUorV = currentUorV * ratioD
 
+Mapping positions from position:
+
+- pivot uv = origin uv + ( pivot uv - origin uv) * ratioUV  // given origin uv constraint
+- point uv = pivot uv + (point uv - pivot uv) * ratioUV	// given pivot uv constraint
+
 As can be seen, without any minD/maxD constraints applied, the prepped UV coordinates of a layout region will remain the same when the screen resizes. 
 ______
 
