@@ -1,6 +1,8 @@
-Draft of a very basic layout constraint system. It doesn't do everything for layout except for basic anchoring/pinning in relation to borders/points. It's meant to work with an Image Slice Map workflow.
+Draft of a very basic layout constraint system. It doesn't do everything for layout except for basic anchoring/pinning in relation to borders/points. It's meant to work with an Image Slice Map workflow, and works on a naive imperative
 
-It approaches the matter under the given convention/paradigm:
+What you get is a very lightweight layout system that only consist of 3 types of constraint classes.
+
+How is this achieved? It approaches the matter under the given convention/paradigm:
  Every layout region must already be visually prepped and pre-arranged relative to a reference parent screen's canvas dimensions. The system only works in preserving the existing layout as it is prepped (which can be a limitation). By default, every layout region will always scale propotionally to that parent screen's dimensions. That means all points of the layout region (it's scaling origin point included) scales to the parent screen's dimensions like it's a UV map polygon itself in relation to the parent's screen's dimensions (or like a responsive image map). You modify this default behaviour by assign any combination of the following UV constraints which are applied in the below mentioned order. 
 
 ________
