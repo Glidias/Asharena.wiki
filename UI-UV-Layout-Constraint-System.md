@@ -1,3 +1,5 @@
+https://github.com/Glidias/trosink/tree/master/haxe/src/troshx/util/layout
+
 Draft of a very basic layout constraint system. It doesn't do everything for layout except for basic anchoring/pinning in relation to borders/points. It's meant to work with an Image Slice Map workflow.
 
 What you get is a very lightweight layout system that only consist of 3 types of constraint classes.
